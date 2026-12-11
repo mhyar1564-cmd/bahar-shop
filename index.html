@@ -1,0 +1,1825 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بهار شاپ | خرید آنلاین لباس زنانه — ارسال از مشهد | bahardress</title>
+<meta name="description" content="بهار شاپ (bahardress)؛ خرید آنلاین پیراهن مجلسی، مانتو، شومیز، دامن و پالتو با تولید اختصاصی، ارسال سریع از مشهد و امکان خرید حضوری.">
+<link rel="canonical" href="https://mhyar1564-cmd.github.io/bahar-shop/">
+<meta property="og:title" content="بهار شاپ — bahardress">
+<meta property="og:description" content="خرید آنلاین لباس زنانه با ارسال از مشهد و تولید اختصاصی.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fa_IR">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://nominatim.openstreetmap.org;">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ClothingStore","name":"بهار شاپ","alternateName":"bahar shop","url":"https://mhyar1564-cmd.github.io/bahar-shop/","areaServed":"IR","address":{"@type":"PostalAddress","addressCountry":"IR","addressRegion":"خراسان رضوی","addressLocality":"مشهد"},"sameAs":["https://instagram.com/bahardress","https://t.me/bahardress"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"ارسال سفارش‌ها از کجاست؟","acceptedAnswer":{"@type":"Answer","text":"بخش عمده‌ی کالاها از مشهد و مستقیم از تولیدی ارسال می‌شود؛ کالاهایی که نشان «ارسال از مشهد» یا «تولیدی» دارند."}},
+{"@type":"Question","name":"امکان خرید حضوری هست؟","acceptedAnswer":{"@type":"Answer","text":"بله؛ کالاهایی که نشان «خرید حضوری مشهد» دارند را می‌توانید حضوری هم ببینید و بخرید."}},
+{"@type":"Question","name":"چطور سایز درست را انتخاب کنم؟","acceptedAnswer":{"@type":"Answer","text":"در صفحه‌ی هر محصول جدول سایز و مشخصات پارچه آمده؛ اگر مردد هستید از پشتیبانی آنلاین بپرسید."}}]}
+</script>
+<style>
+/* ====== TOKENS ====== */
+:root{
+  --bg:#FBF4ED;--sf:#FFFFFF;--sf2:#F6E9DD;--ink:#2A1B23;--ink2:#77616D;--line:#EBDCCB;
+  --rose:#C13A6B;--rose-d:#A72B57;--rose-s:#F9E3EC;--gold:#B98A2F;--green:#1E9E6A;--red:#D64545;
+  --r-xl:26px;--r-lg:18px;--r-md:14px;--r-sm:10px;--pill:999px;
+  --sh:0 12px 34px rgba(42,27,35,.09);--sh2:0 4px 14px rgba(42,27,35,.07);
+  --t:.3s ease;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Vazirmatn',Tahoma,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.9;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input,select,textarea{font-family:inherit;font-size:15px;color:var(--ink)}
+.wrap{max-width:1220px;margin:0 auto;padding:0 20px}
+.ic{flex:none;vertical-align:-3px}
+.skip{position:absolute;right:-999px;top:8px;background:var(--rose);color:#fff;padding:8px 16px;border-radius:var(--r-sm);z-index:200}
+.skip:focus{right:12px}
+:focus-visible{outline:2.5px solid var(--rose);outline-offset:2px;border-radius:4px}
+::selection{background:var(--rose-s)}
+h1,h2,h3{line-height:1.5}
+/* ====== BUTTONS / INPUTS ====== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:var(--pill);font-weight:700;font-size:15px;transition:var(--t);white-space:nowrap}
+.btn-p{background:var(--rose);color:#fff;box-shadow:0 8px 20px rgba(193,58,107,.28)}
+.btn-p:hover{background:var(--rose-d);transform:translateY(-1px)}
+.btn-o{border:1.5px solid var(--line);background:var(--sf);color:var(--ink)}
+.btn-o:hover{border-color:var(--rose);color:var(--rose)}
+.btn-g{background:var(--green);color:#fff}
+.btn-d{background:#F3D7D7;color:var(--red)}
+.btn-sm{padding:8px 14px;font-size:13px}
+.inp{width:100%;min-height:54px;padding:10px 16px;border:1.5px solid var(--line);border-radius:var(--r-md);background:var(--sf);transition:var(--t)}
+.inp:focus{border-color:var(--rose);box-shadow:0 0 0 3px var(--rose-s);outline:none}
+textarea.inp{min-height:96px;padding:14px 16px;line-height:1.9}
+.lbl{display:block;font-size:13px;font-weight:700;color:var(--ink2);margin:14px 0 6px}
+.ferr{color:var(--red);font-size:12.5px;margin-top:5px;min-height:18px}
+/* ====== HEADER ====== */
+.hd{position:sticky;top:0;z-index:90;background:rgba(251,244,237,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd-in{display:flex;align-items:center;gap:14px;height:64px}
+.hd .burger{display:none}
+.lg{font-weight:900;font-size:22px;color:var(--rose);white-space:nowrap;display:inline-flex;align-items:center;gap:2px}
+.lg b{color:var(--ink);font-weight:900}
+.lg::after{content:"✿";font-size:12px;color:var(--gold);margin-right:4px}
+.srch{position:relative;flex:1;max-width:460px;display:flex}
+.srch .q{flex:1;min-height:42px;padding:0 14px 0 46px;border:1.5px solid var(--line);border-radius:var(--pill);background:var(--sf);font-size:14px}
+.srch .q:focus{border-color:var(--rose);box-shadow:0 0 0 3px var(--rose-s);outline:none}
+.srch>.ibtn{position:absolute;left:3px;top:50%;transform:translateY(-50%);width:36px;height:36px}
+.srch-res{position:absolute;top:52px;right:0;left:0;background:var(--sf);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:var(--sh);overflow:hidden;z-index:95}
+.srch-res a{display:flex;justify-content:space-between;gap:10px;padding:10px 16px;font-size:13.5px;border-bottom:1px solid var(--sf2)}
+.srch-res a:last-child{border:none}
+.srch-res a:hover{background:var(--sf2)}
+.srch-res b{color:var(--rose);font-size:12px}
+.nv{display:flex;gap:4px;margin-inline-start:6px}
+.nvl{padding:8px 14px;border-radius:var(--pill);font-weight:600;font-size:14px;display:inline-flex;gap:6px;align-items:center;transition:var(--t)}
+.nvl:hover,.nvl.on{background:var(--rose-s);color:var(--rose)}
+.hact{display:flex;gap:2px;margin-inline-start:auto}
+.ibtn{position:relative;width:42px;height:42px;border-radius:var(--pill);display:inline-flex;align-items:center;justify-content:center;transition:var(--t)}
+.ibtn:hover{background:var(--rose-s);color:var(--rose)}
+.dot{position:absolute;top:4px;left:4px;min-width:17px;height:17px;background:var(--rose);color:#fff;border-radius:var(--pill);font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;padding:0 4px;border:2px solid var(--bg)}
+.dot[hidden]{display:none}
+.bell-panel{position:absolute;top:70px;left:20px;width:min(380px,92vw);background:var(--sf);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh);padding:16px;z-index:96}
+.bp-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.bp-h b{font-size:15px}
+/* ====== HERO ====== */
+.hero{position:relative;height:clamp(420px,56vh,560px);overflow:hidden;background:var(--sf2)}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1s ease;display:flex;align-items:center;pointer-events:none}
+.slide.on{opacity:1;pointer-events:auto}
+.slide-in{max-width:1220px;margin:0 auto;padding:0 20px;width:100%}
+.slide h1{font-size:clamp(28px,5vw,52px);font-weight:900;color:var(--ink);max-width:560px;line-height:1.6}
+.slide p{font-size:clamp(14px,2vw,17px);color:var(--ink2);max-width:480px;margin:12px 0 22px}
+.slide .btn{padding:14px 30px}
+.slide-art{position:absolute;left:4%;top:12%;width:min(300px,34vw);aspect-ratio:1;border-radius:50%;opacity:.85}
+.hero-dots{position:absolute;bottom:18px;right:0;left:0;display:flex;justify-content:center;gap:8px}
+.hdot{width:26px;height:6px;border-radius:var(--pill);background:#fff9;transition:var(--t)}
+.hdot.on{background:var(--rose);width:40px}
+.hero-ar{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:#fffd;box-shadow:var(--sh2);display:flex;align-items:center;justify-content:center;z-index:5;transition:var(--t)}
+.hero-ar:hover{background:#fff;color:var(--rose)}
+/* ====== MARQUEE ====== */
+.mq{background:var(--ink);color:#F3E3D3;overflow:hidden;padding:11px 0;font-size:13.5px;font-weight:600}
+.mq-in{display:flex;gap:48px;width:max-content;animation:mq 26s linear infinite}
+.mq-in span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.mq-in .ic{color:var(--rose)}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(50%)}}
+/* ====== SECTIONS ====== */
+.sec{padding:56px 0 8px}
+.sec-h{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}
+.sec-h h2{font-size:clamp(19px,2.6vw,26px);font-weight:800}
+.sec-h h2 i{font-style:normal;color:var(--rose)}
+.sec-more{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;color:var(--rose);transition:var(--t)}
+.sec-more:hover{gap:10px}
+/* ====== CATEGORY CIRCLES ====== */
+.cbtns{display:flex;gap:18px;overflow-x:auto;padding:6px 2px 14px;scrollbar-width:none}
+.cbtns::-webkit-scrollbar{display:none}
+.cbtn{flex:none;text-align:center;width:104px}
+.cbtn .cc{width:88px;height:88px;border-radius:50%;margin:0 auto 8px;overflow:hidden;position:relative;box-shadow:var(--sh2);border:3px solid #fff;transition:var(--t);display:block}
+.cbtn:hover .cc{transform:scale(1.06);border-color:var(--rose-s)}
+.cbtn .cc img{width:100%;height:100%;object-fit:cover}
+.cbtn .cc .cl{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900;color:#fff}
+.cbtn>span:last-child{font-size:13px;font-weight:700}
+/* ====== PRODUCT CARD ====== */
+.hrow{display:flex;gap:16px;overflow-x:auto;padding:4px 2px 16px;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab}
+.hrow::-webkit-scrollbar{display:none}
+.hrow.drag{scroll-snap-type:none;cursor:grabbing}
+.hrow>*{scroll-snap-align:start;flex:none}
+.pc{width:242px;border-radius:var(--r-xl);overflow:hidden;background:var(--sf);position:relative;transform-style:preserve-3d;transition:transform .25s ease,box-shadow .3s ease;box-shadow:var(--sh2)}
+.pc:hover{box-shadow:var(--sh)}
+.pc-tall{width:262px}
+.pc .im{height:300px;position:relative;overflow:hidden}
+.pc .im img,.pc .im .fab{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.pc:hover .im img{transform:scale(1.05)}
+.fab{background-blend-mode:overlay,normal}
+.pc-ov{position:absolute;inset:auto 0 0 0;padding:44px 14px 12px;color:#fff;background:linear-gradient(180deg,transparent,rgba(20,10,16,.82))}
+.pc-t{font-size:14.5px;font-weight:800;margin-bottom:4px;display:block}
+.pc-m{font-size:11.5px;opacity:.85;display:flex;gap:8px;align-items:center}
+.pchip{position:absolute;top:10px;right:10px;background:#fffc;color:var(--ink);border-radius:var(--pill);padding:5px 12px;font-size:12.5px;font-weight:800;box-shadow:var(--sh2)}
+.pchip del{opacity:.55;font-size:11px;margin-right:5px}
+.achip{position:absolute;top:10px;left:10px;background:var(--rose);color:#fff;border-radius:var(--pill);padding:4px 10px;font-size:11px;font-weight:800}
+.bchip{position:absolute;bottom:8px;left:10px;display:flex;gap:4px;flex-wrap:wrap;max-width:120px}
+.bchip span{background:rgba(255,255,255,.22);backdrop-filter:blur(4px);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:var(--pill);padding:2px 8px;font-size:10.5px;font-weight:700}
+.pc-cta{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:12px;background:var(--ink);color:#fff;font-weight:700;font-size:13.5px;transition:var(--t)}
+.pc-cta:hover{background:var(--rose)}
+.pc-cta.out{background:#B9A9B3}
+.harrow{width:42px;height:42px;border-radius:50%;background:var(--sf);border:1px solid var(--line);box-shadow:var(--sh2);display:inline-flex;align-items:center;justify-content:center;transition:var(--t)}
+.harrow:hover{color:var(--rose);border-color:var(--rose)}
+.rnav{display:flex;gap:8px}
+/* grid variant */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.pgrid .pc{width:auto}
+.pgrid .pc .im{height:280px}
+/* ====== COLLECTIONS ====== */
+.colcard{position:relative;flex:none;width:242px;aspect-ratio:3/4;border-radius:var(--r-xl);overflow:hidden;box-shadow:var(--sh2);transition:var(--t);display:block}
+.colcard:hover{box-shadow:var(--sh);transform:translateY(-2px)}
+.colcard .col-im,.colcard .col-im img,.colcard .col-im .fab{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.colcard .col-ov{position:absolute;inset:auto 0 0 0;padding:40px 16px 14px;color:#fff;background:linear-gradient(180deg,transparent,rgba(20,10,16,.82))}
+.colcard .col-ov b{display:block;font-size:15.5px;font-weight:800}
+.colcard .col-ov i{font-style:normal;font-size:12px;opacity:.85}
+/* ====== DEALS ====== */
+.dwrap{background:linear-gradient(135deg,#2A1B23,#4A2436);border-radius:var(--r-xl);padding:22px;color:#fff}
+.dh{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:16px}
+.dh h2{font-size:clamp(18px,2.4vw,24px);font-weight:900;display:flex;gap:10px;align-items:center}
+.dh h2 .ic{color:#FFB3CB}
+.dtimer{display:flex;gap:6px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:var(--pill);padding:6px 14px;font-weight:800;font-size:14px}
+.dtimer b{background:#fff;color:var(--ink);border-radius:8px;padding:2px 8px;font-size:14px;min-width:34px;text-align:center}
+.dtimer .dt-n{display:inline-flex;align-items:center;gap:6px;direction:ltr}
+.dwrap .pc{background:#fff}
+/* ====== STYLE BANNER ====== */
+.sbanner{border-radius:var(--r-xl);padding:clamp(28px,5vw,54px);position:relative;overflow:hidden;color:#fff;text-align:center}
+.sbanner h2{font-size:clamp(24px,4vw,40px);font-weight:900}
+.sbanner p{opacity:.92;margin:8px 0 20px}
+.sbanner .btn{background:#fff;color:var(--ink)}
+/* ====== TOOLBAR (sort/filter) ====== */
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--sf);border:1px solid var(--line);border-radius:var(--r-lg);padding:12px 16px;margin-bottom:20px}
+.sel{min-height:44px;border:1.5px solid var(--line);border-radius:var(--pill);background:var(--sf);padding:0 14px;font-weight:700;font-size:13.5px}
+.sel:focus{border-color:var(--rose);outline:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:var(--pill);border:1.5px solid var(--line);font-size:13px;font-weight:700;background:var(--sf);transition:var(--t)}
+.chip:hover{border-color:var(--rose)}
+.chip.on{background:var(--rose);border-color:var(--rose);color:#fff}
+.sw{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;font-weight:700;color:var(--ink2);cursor:pointer}
+.sw i{width:44px;height:25px;border-radius:var(--pill);background:#D9C8BC;position:relative;transition:var(--t);flex:none}
+.sw i::after{content:"";position:absolute;top:3px;right:3px;width:19px;height:19px;border-radius:50%;background:#fff;transition:var(--t);box-shadow:var(--sh2)}
+.sw.on i{background:var(--green)}
+.sw.on i::after{right:22px}
+.cnt{font-size:13px;color:var(--ink2);margin-inline-start:auto}
+/* ====== PRODUCT PAGE ====== */
+.crumb{font-size:12.5px;color:var(--ink2);margin:20px 0 14px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.pd{display:grid;grid-template-columns:minmax(300px,480px) 1fr;gap:34px;background:var(--sf);border:1px solid var(--line);border-radius:var(--r-xl);padding:24px}
+.pd-v{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:3/4;position:relative}
+.pd-v img,.pd-v .fab{width:100%;height:100%;object-fit:cover}
+.pd h1{font-size:clamp(20px,3vw,28px);font-weight:900;margin-bottom:8px}
+.pd-price{display:flex;align-items:baseline;gap:12px;margin:14px 0;flex-wrap:wrap}
+.pd-price b{font-size:24px;color:var(--rose)}
+.pd-price del{color:var(--ink2);font-size:15px}
+.pd-price .offb{background:var(--rose);color:#fff;border-radius:var(--pill);padding:3px 10px;font-size:12px;font-weight:800}
+.flg{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.flg span{display:inline-flex;align-items:center;gap:6px;background:var(--sf2);border-radius:var(--pill);padding:6px 12px;font-size:12.5px;font-weight:700;color:var(--ink2)}
+.opt-h{font-size:13.5px;font-weight:800;margin:16px 0 8px}
+.dots{display:flex;gap:10px;flex-wrap:wrap}
+.cdot{width:30px;height:30px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1.5px var(--line);cursor:pointer;transition:var(--t);position:relative}
+.cdot.on{box-shadow:0 0 0 2.5px var(--rose)}
+.sizechips{display:flex;gap:8px;flex-wrap:wrap}
+.sz{min-width:46px;padding:9px 12px;border:1.5px solid var(--line);border-radius:var(--r-sm);font-weight:800;font-size:13.5px;transition:var(--t);text-align:center}
+.sz.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pd-act{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;align-items:center}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:var(--pill);overflow:hidden}
+.qty button{width:40px;height:46px;display:flex;align-items:center;justify-content:center}
+.qty b{min-width:36px;text-align:center;font-size:15px}
+.stockw{font-size:13px;font-weight:700;margin-top:10px;color:var(--ink2)}
+.stockw.low{color:var(--gold)}.stockw.out{color:var(--red)}
+.pd-tabs{display:flex;gap:8px;margin:34px 0 16px;border-bottom:2px solid var(--line)}
+.pd-tab{padding:10px 18px;font-weight:800;font-size:14.5px;border-bottom:3px solid transparent;margin-bottom:-2px;color:var(--ink2)}
+.pd-tab.on{color:var(--rose);border-color:var(--rose)}
+.rv{background:var(--sf);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px;margin-bottom:12px}
+.rv-h{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.stars{color:var(--gold);letter-spacing:2px;font-size:14px}
+.rv-rep{background:var(--rose-s);border-radius:var(--r-md);padding:10px 14px;margin-top:10px;font-size:13.5px}
+.rv-rep b{color:var(--rose);display:block;font-size:12.5px;margin-bottom:3px}
+/* ====== PAGES (static) ====== */
+.page{background:var(--sf);border:1px solid var(--line);border-radius:var(--r-xl);padding:clamp(24px,4vw,44px);margin:26px 0;max-width:860px}
+.page h1{font-size:clamp(22px,3vw,30px);font-weight:900;margin-bottom:8px;display:flex;gap:10px;align-items:center}
+.page h1 .ic{color:var(--rose)}
+.page .sub{color:var(--ink2);font-size:14px;margin-bottom:22px}
+.prose p{margin-bottom:12px;color:var(--ink2)}
+.prose ul{margin:0 20px 14px}
+.prose li{margin-bottom:8px}
+.note{background:var(--rose-s);border-radius:var(--r-md);padding:12px 16px;font-size:13.5px;color:var(--rose-d);font-weight:700;margin:18px 0}
+.faq{background:var(--sf);border:1px solid var(--line);border-radius:var(--r-md);margin-bottom:10px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:15px 18px;font-weight:700;font-size:14.5px;text-align:right}
+.faq-a{padding:0 18px;max-height:0;overflow:hidden;transition:max-height .35s ease,color var(--t);color:var(--ink2);font-size:14px}
+.faq.open .faq-a{max-height:320px;padding:0 18px 16px}
+.faq.open .faq-q .ic{transform:rotate(180deg)}
+.faq-q .ic{transition:var(--t)}
+/* ====== MODALS ====== */
+.modal{position:fixed;inset:0;background:rgba(30,15,24,.55);backdrop-filter:blur(4px);z-index:120;display:flex;align-items:center;justify-content:center;padding:16px}
+.modal[hidden]{display:none}
+.mbox{background:var(--bg);border-radius:var(--r-xl);width:min(480px,100%);max-height:92vh;overflow:auto;padding:26px;position:relative;box-shadow:var(--sh);animation:mpop .3s ease}
+@keyframes mpop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1}}
+.mclose{position:absolute;top:14px;left:14px;width:36px;height:36px;border-radius:50%;background:var(--sf2);display:flex;align-items:center;justify-content:center;transition:var(--t)}
+.mclose:hover{background:var(--rose-s);color:var(--rose)}
+.mh{font-size:19px;font-weight:900;margin-bottom:4px;display:flex;gap:10px;align-items:center}
+.mh .ic{color:var(--rose)}
+.ms{font-size:13px;color:var(--ink2);margin-bottom:8px}
+/* auth */
+.av[hidden]{display:none}
+.aopts{display:grid;gap:12px;margin-top:16px}
+.aopt{display:flex;align-items:center;gap:14px;background:var(--sf);border:1.5px solid var(--line);border-radius:var(--r-lg);padding:18px;width:100%;text-align:right;transition:var(--t)}
+.aopt:hover{border-color:var(--rose);transform:translateY(-2px);box-shadow:var(--sh2)}
+.aopt .ai{width:50px;height:50px;border-radius:var(--r-md);background:var(--rose-s);color:var(--rose);display:flex;align-items:center;justify-content:center;flex:none}
+.aopt b{display:block;font-size:15.5px}
+.aopt span span{font-size:12.5px;color:var(--ink2)}
+.a-link{color:var(--rose);font-weight:700;font-size:13px;display:inline-flex;gap:5px;align-items:center}
+.a-foot{margin-top:16px;font-size:13.5px;color:var(--ink2);text-align:center}
+/* OTP glassy */
+.otp-zone{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.75);border-radius:var(--r-lg);padding:20px;margin:14px 0;backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 #fff,inset 0 -14px 24px -18px rgba(193,58,107,.4)}
+.otp{display:flex;gap:10px;justify-content:center;direction:ltr}
+.otp-i{width:52px;height:60px;text-align:center;font-size:24px;font-weight:900;border:1.5px solid var(--line);border-radius:var(--r-md);background:#fffd;transition:var(--t);caret-color:var(--rose)}
+.otp-i:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 4px rgba(193,58,107,.18),0 0 18px rgba(193,58,107,.28)}
+.otp-i.fill{animation:otppop .3s ease}
+@keyframes otppop{0%{transform:scale(.86)}60%{transform:scale(1.08)}100%{transform:scale(1)}}
+.otp.err .otp-i{animation:shake .4s ease;border-color:var(--red)}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.otp-hint{background:var(--gold);color:#fff;border-radius:var(--pill);padding:6px 14px;font-size:12.5px;font-weight:800;display:inline-flex;gap:6px;margin-top:12px}
+.otp-ok{display:none;align-items:center;gap:8px;color:var(--green);font-weight:800;margin-top:12px;justify-content:center}
+.otp-ok.on{display:flex}
+.otp-ok svg path{stroke-dasharray:60;stroke-dashoffset:60;animation:draw .6s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+/* ====== AUTH PANEL (rectangular, sliding blade) ====== */
+#mAuth .mbox{width:min(860px,100%);padding:0;border-radius:var(--r-lg);background:transparent;box-shadow:0 26px 70px rgba(30,15,24,.45)}
+#mAuth .mclose{z-index:6;transition:var(--t)}
+#mAuth .mbox[data-mode="login"] .mclose{background:rgba(255,255,255,.16);color:#fff}
+#mAuth .mbox[data-mode="login"] .mclose:hover{background:rgba(255,255,255,.28);color:#fff}
+.sg{position:relative;min-height:560px;background:#FFFBF7;border-radius:var(--r-lg);overflow:hidden;isolation:isolate}
+.sg-pane{position:absolute;top:0;bottom:0;width:46%;padding:34px 38px;display:flex;flex-direction:column;justify-content:center;opacity:1;visibility:visible;transition:opacity .45s ease .3s,visibility 0s linear 0s}
+.sg-login{right:0;padding-right:96px}
+.sg-reg{left:0}
+.sg[data-mode="login"] .sg-reg,.sg[data-mode="reg"] .sg-login{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility 0s linear .25s}
+.sg-h{font-size:22px;font-weight:900;color:var(--ink);line-height:1.5}
+.sg-h::after{content:"";display:block;width:34px;height:3px;border-radius:3px;background:var(--gold);margin-top:6px}
+.sg .lbl{margin:12px 0 5px}
+.sg .inp{min-height:48px;border-radius:12px;background:#fff}
+.sg .btn-p{width:100%;margin-top:6px;border-radius:12px}
+.sg .ferr{min-height:20px}
+.sg-links{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px}
+.sg-sw{margin-top:16px;font-size:13.5px;color:var(--ink2)}
+.sg-blade,.sg-gold{position:absolute;top:0;bottom:0;left:0;width:56%;transition:transform .8s cubic-bezier(.7,0,.2,1),clip-path .8s cubic-bezier(.7,0,.2,1)}
+.sg-blade{z-index:2;color:#fff;background:radial-gradient(circle at 78% 14%,rgba(255,255,255,.16),transparent 46%),radial-gradient(circle at 12% 92%,rgba(185,138,47,.28),transparent 50%),linear-gradient(150deg,#57203C 0%,#8E2A57 58%,#C13A6B 135%);clip-path:polygon(0 0,100% 0,86% 100%,0 100%)}
+.sg-gold{z-index:3;background:linear-gradient(180deg,#E6C477,#B98A2F);clip-path:polygon(calc(100% - 3px) 0,100% 0,86% 100%,calc(86% - 3px) 100%);pointer-events:none}
+.sg[data-mode="reg"] .sg-blade{transform:translateX(78.5714%);clip-path:polygon(14% 0,100% 0,100% 100%,0 100%)}
+.sg[data-mode="reg"] .sg-gold{transform:translateX(78.5714%);clip-path:polygon(14% 0,calc(14% + 3px) 0,3px 100%,0 100%)}
+.sg-bt{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 15% 0 15%;transition:opacity .4s ease .35s}
+.sg-bt .sg-eb{font-size:13px;font-weight:700;letter-spacing:.02em;color:#E6C477;margin-bottom:10px}
+.sg-bt h3{font-size:30px;font-weight:900;line-height:1.5;margin-bottom:10px}
+.sg-bt p{font-size:14px;line-height:2;color:rgba(255,255,255,.82);max-width:300px}
+.sg[data-mode="login"] .sg-bt-reg,.sg[data-mode="reg"] .sg-bt-login{opacity:0;transition:opacity .2s ease}
+/* OTP + forgot: dark glass card */
+#mAuth .mbox[data-view="otp"],#mAuth .mbox[data-view="forgot"]{width:min(430px,100%);padding:34px 28px 26px;color:#fff;background:linear-gradient(160deg,rgba(255,255,255,.15),rgba(255,255,255,.04)),rgba(34,19,28,.78);-webkit-backdrop-filter:blur(24px) saturate(1.2);backdrop-filter:blur(24px) saturate(1.2);border:1px solid rgba(255,255,255,.18)}
+#mAuth .mbox[data-view="otp"] .mclose,#mAuth .mbox[data-view="forgot"] .mclose{background:rgba(255,255,255,.12);color:#fff}
+#mAuth .mbox[data-view="otp"] .mh,#mAuth .mbox[data-view="forgot"] .mh{color:#fff;justify-content:center;text-align:center;font-size:20px;margin-top:6px}
+#mAuth .mbox[data-view="otp"] .ms,#mAuth .mbox[data-view="forgot"] .ms{color:rgba(255,255,255,.68);text-align:center;margin-bottom:14px}
+#mAuth .mbox[data-view="otp"] .inp,#mAuth .mbox[data-view="forgot"] .inp{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22);color:#fff;border-radius:12px}
+#mAuth .mbox[data-view="otp"] .inp::placeholder,#mAuth .mbox[data-view="forgot"] .inp::placeholder{color:rgba(255,255,255,.4)}
+#mAuth .mbox[data-view="otp"] .inp:focus,#mAuth .mbox[data-view="forgot"] .inp:focus{border-color:#FF6B9A;box-shadow:0 0 0 3px rgba(255,107,154,.22)}
+#mAuth .mbox[data-view="otp"] .lbl,#mAuth .mbox[data-view="forgot"] .lbl{color:rgba(255,255,255,.72)}
+#mAuth .mbox[data-view="otp"] .btn-p,#mAuth .mbox[data-view="forgot"] .btn-p{border-radius:12px}
+#mAuth .mbox[data-view="otp"] .a-link,#mAuth .mbox[data-view="forgot"] .a-link{color:#fff}
+#mAuth .mbox[data-view="otp"] .a-link:disabled{opacity:.55;cursor:default}
+#mAuth .mbox[data-view="otp"] .a-foot,#mAuth .mbox[data-view="forgot"] .a-foot{color:rgba(255,255,255,.7)}
+#mAuth .mbox[data-view="otp"] .ferr,#mAuth .mbox[data-view="forgot"] .ferr{color:#FF9C9C}
+#mAuth .otp-zone{background:transparent;border:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:10px 0 4px;margin:6px 0 10px}
+#mAuth .otp-i{background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.24);color:#fff;caret-color:#FF6B9A}
+#mAuth .otp-i.fill{border-color:rgba(255,255,255,.55)}
+#mAuth .otp-i:focus{border-color:#FF6B9A;box-shadow:0 0 0 4px rgba(255,107,154,.2),0 0 20px rgba(255,107,154,.35)}
+#mAuth .otp.err .otp-i{border-color:#FF7A7A}
+#mAuth .otp-ok{color:#4ADE9D}
+@media(max-width:720px){
+  .sg{min-height:0}
+  .sg-blade,.sg-gold{display:none}
+  .sg-pane{position:static;width:100%;padding:34px 22px 26px;display:none}
+  .sg[data-mode="login"] .sg-login,.sg[data-mode="reg"] .sg-reg{display:flex;opacity:1;visibility:visible}
+  #mAuth .mbox[data-mode="login"] .mclose{background:var(--sf2);color:var(--ink)}
+}
+/* drawers */
+.drawer{position:fixed;top:0;bottom:0;left:0;width:min(400px,94vw);background:var(--bg);z-index:130;box-shadow:var(--sh);transform:translateX(-105%);transition:transform .35s ease;display:flex;flex-direction:column}
+.drawer[hidden]{display:none}
+.drawer.open{transform:none}
+.drawer-h{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line);font-weight:900;font-size:17px}
+.drawer-b{flex:1;overflow:auto;padding:16px 20px}
+.drawer-f{padding:16px 20px;border-top:1px solid var(--line)}
+.ci{display:flex;gap:12px;background:var(--sf);border:1px solid var(--line);border-radius:var(--r-lg);padding:10px;margin-bottom:10px}
+.ci-th{width:64px;height:76px;border-radius:var(--r-sm);overflow:hidden;flex:none}
+.ci-th img,.ci-th .fab{width:100%;height:100%;object-fit:cover}
+.ci-b{flex:1;font-size:13px}
+.ci-b b{display:block;font-size:13.5px;margin-bottom:3px}
+.ci-r{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end}
+.ci-x{color:var(--ink2)}
+.ci-x:hover{color:var(--red)}
+/* ====== ACCOUNT ====== */
+.acct-h{display:flex;align-items:center;gap:14px;background:var(--sf);border:1px solid var(--line);border-radius:var(--r-xl);padding:18px 22px;margin:24px 0 16px;flex-wrap:wrap}
+.acct-h .avt{width:54px;height:54px;border-radius:50%;background:var(--rose-s);color:var(--rose);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900;flex:none}
+.acct-tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}
+.acct-tabs::-webkit-scrollbar{display:none}
+.atab{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border-radius:var(--pill);background:var(--sf);border:1.5px solid var(--line);font-size:13.5px;font-weight:700;white-space:nowrap;transition:var(--t)}
+.atab:hover{border-color:var(--rose)}
+.atab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.acard{background:var(--sf);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px;margin-bottom:14px}
+.acard-h{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.acard-h b{font-size:14.5px}
+.stpill{display:inline-flex;align-items:center;gap:6px;border-radius:var(--pill);padding:5px 12px;font-size:12px;font-weight:800}
+.st-pending{background:#FFF2D9;color:#9A6B00}.st-processing{background:#E3EDFF;color:#2B5BB5}.st-shipped{background:#E7F3FF;color:#1F6FB8}.st-delivered{background:#E3F5EB;color:var(--green)}.st-returned{background:#FCE8E8;color:var(--red)}.st-canceled{background:#EEE7EC;color:var(--ink2)}
+.tl{display:flex;gap:0;margin:16px 0 6px;overflow-x:auto}
+.tl-s{flex:1;text-align:center;position:relative;min-width:80px;font-size:11.5px;font-weight:700;color:var(--ink2)}
+.tl-s::before{content:"";width:12px;height:12px;border-radius:50%;background:#D9C8BC;display:block;margin:0 auto 6px;position:relative;z-index:2}
+.tl-s::after{content:"";position:absolute;top:5px;right:50%;left:-50%;height:2px;background:#E4D5C6}
+.tl-s:first-child::after{display:none}
+.tl-s.on::before{background:var(--green)}
+.tl-s.on::after{background:var(--green)}
+.tl-s.done{color:var(--green)}
+.odet{background:var(--sf2);border-radius:var(--r-md);padding:12px 16px;font-size:13px;margin-top:10px;display:none}
+.odet.open{display:block}
+.odet p{margin-bottom:4px}
+.odet b{color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.stat{background:var(--sf);border:1px solid var(--line);border-radius:var(--r-lg);padding:16px;text-align:center}
+.stat b{font-size:24px;color:var(--rose);display:block}
+.stat span{font-size:12.5px;color:var(--ink2)}
+.banner{background:var(--rose-s);border:1.5px dashed var(--rose);border-radius:var(--r-lg);padding:14px 18px;font-size:13.5px;font-weight:700;color:var(--rose-d);margin-bottom:16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+/* ====== ADDRESS / MAP ====== */
+#amap{height:300px;border-radius:var(--r-lg);border:1px solid var(--line);z-index:1;background:#E8E3DC}
+.mapbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px;position:relative}
+.combo{position:relative;flex:1;min-width:190px}
+.combo-l{position:absolute;top:52px;right:0;left:0;background:#fff;border:1px solid var(--line);border-radius:var(--r-md);box-shadow:var(--sh);z-index:40;overflow:hidden;max-height:220px;overflow-y:auto}
+.combo-i{display:block;width:100%;text-align:right;padding:9px 14px;font-size:13.5px;border-bottom:1px solid var(--sf2)}
+.combo-i:hover{background:var(--rose-s)}
+.geo-r{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);margin-top:8px;max-height:150px;overflow:auto}
+.geo-r button{display:block;width:100%;text-align:right;padding:9px 14px;font-size:12.5px;border-bottom:1px solid var(--sf2)}
+.geo-r button:hover{background:var(--rose-s)}
+.maphint{font-size:12px;color:var(--ink2);margin-top:8px}
+/* ====== CHECKOUT ====== */
+.co{display:grid;grid-template-columns:1fr 340px;gap:20px;align-items:start}
+.radio-card{display:flex;align-items:center;gap:12px;background:var(--sf);border:1.5px solid var(--line);border-radius:var(--r-lg);padding:14px 16px;margin-bottom:10px;width:100%;text-align:right;transition:var(--t)}
+.radio-card.on{border-color:var(--rose);background:var(--rose-s)}
+.radio-card b{display:block;font-size:14px}
+.radio-card span span{font-size:12.5px;color:var(--ink2)}
+.sumline{display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:8px}
+.sumline.tot{font-weight:900;font-size:16px;border-top:1.5px dashed var(--line);padding-top:10px;margin-top:10px}
+/* ====== ADMIN ====== */
+.adm-tabs{display:flex;gap:6px;overflow-x:auto;padding:14px 0;scrollbar-width:none}
+.adm-tabs::-webkit-scrollbar{display:none}
+.atb{display:inline-flex;align-items:center;gap:7px;padding:10px 16px;border-radius:var(--pill);background:var(--sf);border:1.5px solid var(--line);font-size:13.5px;font-weight:700;white-space:nowrap;transition:var(--t);cursor:pointer}
+.atb:hover{border-color:var(--rose);color:var(--rose)}
+.atb.on{background:var(--rose);color:#fff;border-color:var(--rose)}
+.tbl{background:var(--sf);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;margin-bottom:16px}
+.tr{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--sf2);font-size:13px;flex-wrap:wrap}
+.tr:last-child{border:none}
+.tr>img,.tr .tr-fab{width:44px;height:52px;border-radius:8px;object-fit:cover;flex:none}
+.tr b{font-size:13.5px}
+.tr .grow{flex:1;min-width:120px}
+.tr-act{display:flex;gap:6px;flex-wrap:wrap}
+.ib{width:34px;height:34px;border-radius:var(--r-sm);display:inline-flex;align-items:center;justify-content:center;background:var(--sf2);transition:var(--t)}
+.ib:hover{background:var(--rose-s);color:var(--rose)}
+.ib.danger:hover{background:#FCE8E8;color:var(--red)}
+.inbox{display:grid;grid-template-columns:280px 1fr;gap:0;background:var(--sf);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;min-height:420px}
+.inb-l{border-left:1px solid var(--sf2);overflow-y:auto;max-height:520px}
+.inb-i{padding:13px 16px;border-bottom:1px solid var(--sf2);cursor:pointer;transition:var(--t)}
+.inb-i:hover,.inb-i.on{background:var(--rose-s)}
+.inb-i b{font-size:13.5px;display:flex;justify-content:space-between;gap:8px}
+.inb-i span{font-size:12px;color:var(--ink2);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.unb{background:var(--rose);color:#fff;border-radius:var(--pill);font-size:10.5px;padding:1px 7px;font-weight:800}
+.chat-m{max-width:75%;padding:10px 14px;border-radius:var(--r-lg);font-size:13.5px;margin-bottom:8px}
+.chat-m.u{background:var(--sf2);margin-inline-start:auto}
+.chat-m.a{background:var(--rose-s);margin-inline-end:auto}
+.chat-t{font-size:10.5px;opacity:.6;display:block;margin-top:3px}
+.msgchips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.msgchip{background:var(--rose-s);color:var(--rose-d);border-radius:var(--pill);padding:5px 12px;font-size:12px;font-weight:800;display:inline-flex;gap:6px;align-items:center}
+.nfp-i{display:flex;gap:12px;padding:12px 4px;border-bottom:1px solid var(--sf2);font-size:13px}
+.nfp-i:last-child{border:none}
+.nfp-ic{width:40px;height:40px;border-radius:var(--r-md);background:var(--rose-s);color:var(--rose);display:flex;align-items:center;justify-content:center;flex:none}
+.nfp-i.new{background:var(--sf2);border-radius:var(--r-md);padding-inline:8px}
+/* ====== FOOTER ====== */
+.ft{background:var(--ink);color:#E9DCCB;margin-top:70px;padding:52px 0 0}
+.ft-g{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:34px;padding-bottom:36px}
+.flogo{font-size:26px;font-weight:900;color:#fff;display:inline-flex;align-items:center;white-space:nowrap;gap:2px}
+.flogo b{color:var(--rose);font-weight:900}
+.flogo::after{content:"✿";font-size:13px;color:var(--gold);margin-right:6px}
+.ft p,.ft a{font-size:13.5px;color:#C9B4A4}
+.ft h4{color:#fff;font-size:15px;margin-bottom:14px}
+.ft-l{display:flex;flex-direction:column;gap:9px}
+.ft-l a{display:inline-flex;gap:8px;align-items:center;transition:var(--t)}
+.ft-l a:hover{color:#fff}
+.ft-soc{display:flex;gap:8px;margin-top:14px}
+.ft-soc a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.08);display:inline-flex;align-items:center;justify-content:center;transition:var(--t)}
+.ft-soc a:hover{background:var(--rose);color:#fff}
+.ft-b{border-top:1px solid rgba(255,255,255,.1);padding:16px 0;text-align:center;font-size:12.5px;color:#9B8478}
+/* ====== SUPPORT ====== */
+.sfab{position:fixed;bottom:20px;right:20px;z-index:110}
+.sfab>button{width:56px;height:56px;border-radius:50%;background:var(--rose);color:#fff;box-shadow:0 10px 26px rgba(193,58,107,.4);display:flex;align-items:center;justify-content:center;transition:var(--t)}
+.sfab>button:hover{transform:scale(1.07)}
+.schat{position:fixed;bottom:88px;right:20px;width:min(340px,92vw);background:var(--bg);border-radius:var(--r-lg);box-shadow:var(--sh);z-index:110;overflow:hidden;border:1px solid var(--line)}
+.schat-h{background:var(--ink);color:#fff;padding:14px 18px;font-weight:800;font-size:14.5px;display:flex;justify-content:space-between;align-items:center}
+.schat-b{padding:14px;max-height:320px;overflow:auto}
+.schat-f{padding:12px;border-top:1px solid var(--line);display:flex;gap:8px}
+/* toast */
+#tst{position:fixed;bottom:22px;right:50%;transform:translateX(50%);z-index:200;display:flex;flex-direction:column;gap:8px;align-items:center}
+.toast{background:var(--ink);color:#fff;border-radius:var(--pill);padding:11px 22px;font-size:13.5px;font-weight:700;box-shadow:var(--sh);animation:mpop .3s ease;display:flex;gap:8px;align-items:center}
+.toast.ok{background:var(--green)}.toast.bad{background:var(--red)}
+/* misc */
+.empty{text-align:center;padding:60px 20px;color:var(--ink2)}
+.empty .ic{color:var(--rose);margin-bottom:10px}
+.hide{display:none!important}
+/* ====== RESPONSIVE ====== */
+@media(max-width:1024px){.nv{display:none}.hd .burger{display:inline-flex}}
+@media(max-width:860px){
+  .hd-in{flex-wrap:wrap;height:auto;padding:10px 0;row-gap:10px}
+  .srch{order:5;flex-basis:100%;max-width:none}
+  .pd{grid-template-columns:1fr}
+  .co{grid-template-columns:1fr}
+  .ft-g{grid-template-columns:1fr;gap:26px}
+  .inbox{grid-template-columns:1fr}
+  .inb-l{max-height:180px;border-left:none;border-bottom:1px solid var(--sf2)}
+  .pc{width:210px}.pc-tall{width:224px}.pc .im{height:260px}
+}
+@media(max-width:520px){.pgrid{grid-template-columns:repeat(2,1fr);gap:10px}.pgrid .pc .im{height:190px}.pc-t{font-size:12.5px}.otp-i{width:44px;height:52px;font-size:20px}}
+/* ====== REDUCED MOTION ====== */
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .mq-in{animation:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#app">پرش به محتوا</a>
+
+<!-- ====== HEADER ====== -->
+<header class="hd" id="hd">
+  <div class="wrap hd-in">
+    <button class="ibtn burger" id="burger" aria-label="منو" aria-expanded="false"></button>
+    <a class="lg" href="#/">بهار<b>شاپ</b></a>
+    <div class="srch">
+      <input class="q" id="q" type="search" placeholder="جستجوی محصول" aria-label="جستجوی محصولات" autocomplete="off">
+      <button class="ibtn" data-a="do-search" aria-label="جستجو"></button>
+      <div class="srch-res" id="sres" hidden></div>
+    </div>
+    <nav class="nv" id="nv" aria-label="منوی اصلی">
+      <a class="nvl" href="#/" data-r="/">خانه</a>
+      <button class="nvl" data-a="goto-cats">دسته‌بندی‌ها</button>
+      <a class="nvl" href="#/deals" data-r="/deals">شگفت‌انگیز</a>
+      <a class="nvl" href="#/collections" data-r="/collections">کالکشن‌ها</a>
+    </nav>
+    <div class="hact">
+      <button class="ibtn" id="bellBtn" data-a="open-bell" aria-label="پیغام‌ها"><span class="dot" id="bdot" hidden></span></button>
+      <button class="ibtn" id="cartBtn" data-a="open-cart" aria-label="سبد خرید"><span class="dot" id="cdot" hidden></span></button>
+      <button class="ibtn" id="accBtn" data-a="open-account" aria-label="حساب کاربری"></button>
+    </div>
+  </div>
+  <div class="bell-panel" id="bellp" hidden></div>
+</header>
+
+<!-- ====== APP ====== -->
+<main id="app"></main>
+
+<!-- ====== FOOTER ====== -->
+<footer class="ft" id="ft"></footer>
+
+<!-- ====== CART DRAWER ====== -->
+<aside class="drawer" id="cd" aria-label="سبد خرید" hidden>
+  <div class="drawer-h"><span>سبد خرید</span><button class="ibtn" data-a="cart-close" aria-label="بستن"></button></div>
+  <div class="drawer-b" id="clist"></div>
+  <div class="drawer-f" id="cfoot"></div>
+</aside>
+
+<!-- ====== AUTH MODAL ====== -->
+<div class="modal" id="mAuth" hidden>
+  <div class="mbox" data-view="sign" data-mode="login">
+    <button class="mclose" data-a="mclose" aria-label="بستن"></button>
+    <div class="av" id="av-sign">
+      <div class="sg" id="sg" data-mode="login">
+        <div class="sg-pane sg-login" id="sg-login">
+          <div class="sg-h">ورود به حساب کاربری</div>
+          <form id="fPass" novalidate>
+            <label class="lbl" for="lp-phone">شماره موبایل</label>
+            <input class="inp" id="lp-phone" inputmode="numeric" autocomplete="tel">
+            <label class="lbl" for="lp-pass">رمز عبور</label>
+            <input class="inp" id="lp-pass" type="password" autocomplete="current-password">
+            <div class="ferr" id="lp-err"></div>
+            <button class="btn btn-p">ورود</button>
+          </form>
+          <div class="sg-links"><button class="a-link" data-a="auth-otp">ورود با کد یکبارمصرف</button><button class="a-link" data-a="auth-forgot">فراموشی رمز عبور</button></div>
+          <div class="sg-sw">حساب کاربری ندارید؟ <button class="a-link" data-a="auth-reg">ثبت‌نام</button></div>
+        </div>
+        <div class="sg-pane sg-reg" id="sg-reg">
+          <div class="sg-h">ایجاد حساب کاربری</div>
+          <form id="fReg" novalidate>
+            <label class="lbl" for="rg-name">نام و نام‌خانوادگی</label>
+            <input class="inp" id="rg-name">
+            <label class="lbl" for="rg-phone">شماره موبایل</label>
+            <input class="inp" id="rg-phone" inputmode="numeric">
+            <label class="lbl" for="rg-pass">رمز عبور (حداقل ۶ کاراکتر)</label>
+            <input class="inp" id="rg-pass" type="password">
+            <div class="ferr" id="rg-err"></div>
+            <button class="btn btn-p">ساخت حساب</button>
+          </form>
+          <div class="sg-sw">قبلاً ثبت‌نام کرده‌اید؟ <button class="a-link" data-a="back-choose">ورود</button></div>
+        </div>
+        <div class="sg-blade" aria-hidden="true">
+          <div class="sg-bt sg-bt-login"><span class="sg-eb">بهار شاپ</span><h3>خوش آمدید</h3><p>با ورود به حساب کاربری، سفارش‌ها و پیغام‌های خود را پیگیری کنید.</p></div>
+          <div class="sg-bt sg-bt-reg"><span class="sg-eb">بهار شاپ</span><h3>عضویت در بهار شاپ</h3><p>با ساخت حساب کاربری، خرید و پیگیری سفارش‌ها سریع‌تر و ساده‌تر انجام می‌شود.</p></div>
+        </div>
+        <div class="sg-gold" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="av" id="av-otp" hidden>
+      <div class="mh" id="otp-title">ورود با کد یکبارمصرف</div>
+      <p class="ms" id="otp-sub">شماره موبایل خود را وارد کنید تا کد تأیید برای شما ارسال شود.</p>
+      <div id="otp-step1">
+        <input class="inp" id="ot-phone" inputmode="numeric" aria-label="شماره موبایل">
+        <div class="ferr" id="ot-err"></div>
+        <button class="btn btn-p" style="width:100%;margin-top:8px" data-a="otp-send">ارسال کد تأیید</button>
+        <div class="a-foot"><button class="a-link" data-a="back-choose">بازگشت</button></div>
+      </div>
+      <div id="otp-step2" hidden>
+        <div class="otp-zone">
+          <div class="otp" id="otpBoxes">
+            <input class="otp-i" maxlength="1" inputmode="numeric" aria-label="رقم ۱"><input class="otp-i" maxlength="1" inputmode="numeric" aria-label="رقم ۲"><input class="otp-i" maxlength="1" inputmode="numeric" aria-label="رقم ۳"><input class="otp-i" maxlength="1" inputmode="numeric" aria-label="رقم ۴"><input class="otp-i" maxlength="1" inputmode="numeric" aria-label="رقم ۵">
+          </div>
+          <div style="text-align:center"><span class="otp-hint" id="otpHint" hidden></span></div>
+          <div class="otp-ok" id="otpOk"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m20 6-11 11-5-5"/></svg> تأیید شد!</div>
+        </div>
+        <div style="text-align:center"><span style="font-size:13px;opacity:.7">کد را دریافت نکردید؟</span> <button class="a-link" id="otpResend" data-a="otp-resend">ارسال مجدد کد</button></div>
+        <div class="ferr" id="otp-err" style="text-align:center"></div>
+      </div>
+    </div>
+    <div class="av" id="av-forgot" hidden>
+      <div class="mh">بازیابی رمز عبور</div>
+      <p class="ms">شماره موبایل خود را وارد کنید؛ کد تأیید ارسال می‌شود و سپس رمز عبور جدید را ثبت می‌کنید.</p>
+      <div id="fg-step1">
+        <input class="inp" id="fg-phone" inputmode="numeric" aria-label="شماره موبایل">
+        <div class="ferr" id="fg-err"></div>
+        <button class="btn btn-p" style="width:100%;margin-top:8px" data-a="fg-send">ادامه</button>
+        <div class="a-foot"><button class="a-link" data-a="back-choose">بازگشت</button></div>
+      </div>
+      <div id="fg-step2" hidden>
+        <div class="otp-zone">
+          <div class="otp" id="fgBoxes">
+            <input class="otp-i" maxlength="1" inputmode="numeric" aria-label="رقم ۱"><input class="otp-i" maxlength="1" inputmode="numeric" aria-label="رقم ۲"><input class="otp-i" maxlength="1" inputmode="numeric" aria-label="رقم ۳"><input class="otp-i" maxlength="1" inputmode="numeric" aria-label="رقم ۴"><input class="otp-i" maxlength="1" inputmode="numeric" aria-label="رقم ۵">
+          </div>
+          <div style="text-align:center"><span class="otp-hint" id="fgHint" hidden></span></div>
+          <div class="otp-ok" id="fgOk"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m20 6-11 11-5-5"/></svg> تأیید شد!</div>
+        </div>
+        <div class="ferr" id="fg-err2" style="text-align:center"></div>
+      </div>
+      <div id="fg-step3" hidden>
+        <label class="lbl" for="fg-new">رمز عبور جدید</label>
+        <input class="inp" id="fg-new" type="password">
+        <div class="ferr" id="fg-err3"></div>
+        <button class="btn btn-p" style="width:100%;margin-top:8px" data-a="fg-save">ثبت رمز عبور جدید</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== COMPLETE PROFILE MODAL ====== -->
+<div class="modal" id="mComp" hidden>
+  <div class="mbox">
+    <button class="mclose" data-a="mclose" aria-label="بستن"></button>
+    <div class="mh">حسابت رو کامل کن 🌷</div>
+    <p class="ms">این اطلاعات برای ارسال سفارش و فاکتورت لازمه؛ ایمیل اختیاریه ولی اگه بدی، اطلاع خریدها برات ایمیل می‌شه.</p>
+    <form id="fComp" novalidate>
+      <label class="lbl" for="cp-name">نام و نام‌خانوادگی</label>
+      <input class="inp" id="cp-name">
+      <label class="lbl" for="cp-nid">کد ملی (۱۰ رقم)</label>
+      <input class="inp" id="cp-nid" inputmode="numeric" maxlength="10">
+      <label class="lbl">تاریخ تولد</label>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px">
+        <select class="inp" id="cp-y" aria-label="سال"></select>
+        <select class="inp" id="cp-m" aria-label="ماه"></select>
+        <select class="inp" id="cp-d" aria-label="روز"></select>
+      </div>
+      <label class="lbl" for="cp-mail">ایمیل (اختیاری)</label>
+      <input class="inp" id="cp-mail" type="email">
+      <div class="ferr" id="cp-err"></div>
+      <button class="btn btn-p" style="width:100%">ذخیره</button>
+    </form>
+  </div>
+</div>
+
+<!-- ====== ADDRESS MODAL (map) ====== -->
+<div class="modal" id="mAddr" hidden>
+  <div class="mbox" style="width:min(620px,100%)">
+    <button class="mclose" data-a="mclose" aria-label="بستن"></button>
+    <div class="mh">آدرس جدید</div>
+    <p class="ms">از روی نقشه انتخاب کن یا دستی وارد کن — نقشه اختیاریه.</p>
+    <label class="lbl" for="ad-title">عنوان آدرس</label>
+    <input class="inp" id="ad-title">
+    <div class="lbl" style="margin-top:16px">انتخاب شهر (قابل جستجو)</div>
+    <div class="mapbar">
+      <div class="combo"><input class="inp" id="ad-city" autocomplete="off"><div class="combo-l" id="ad-cityL" hidden></div></div>
+      <input class="inp" id="ad-q" style="flex:2;min-width:180px" placeholder="جستجوی آدرس دقیق روی نقشه…">
+      <button class="btn btn-o btn-sm" data-a="geo-btn">جستجو</button>
+    </div>
+    <div id="geoRes" class="geo-r" hidden></div>
+    <div id="amap" style="margin-top:12px" role="application" aria-label="نقشه انتخاب آدرس"></div>
+    <p class="maphint">روی نقشه بزن یا مارکر رو بکش تا دقیقاً خونه‌ت پیدا شه، بعد «تأیید موقعیت» رو بزن تا شهر و خیابان خودکار پر شه.</p>
+    <button class="btn btn-o" style="width:100%;margin-top:10px" data-a="map-confirm">تأیید موقعیت روی نقشه</button>
+    <label class="lbl" for="ad-street">خیابان و جزئیات دستی (اگه نقشه استفاده نکردی)</label>
+    <textarea class="inp" id="ad-street"></textarea>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:4px">
+      <div><label class="lbl" for="ad-floor">طبقه</label><input class="inp" id="ad-floor" inputmode="numeric"></div>
+      <div><label class="lbl" for="ad-plaque">پلاک</label><input class="inp" id="ad-plaque" inputmode="numeric"></div>
+      <div><label class="lbl" for="ad-unit">واحد (اختیاری)</label><input class="inp" id="ad-unit" inputmode="numeric"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+      <div><label class="lbl" for="ad-postal">کد پستی</label><input class="inp" id="ad-postal" inputmode="numeric" maxlength="10"></div>
+      <div><label class="lbl" for="ad-hphone">تلفن منزل (اختیاری)</label><input class="inp" id="ad-hphone" inputmode="numeric"></div>
+    </div>
+    <div class="ferr" id="ad-err"></div>
+    <button class="btn btn-p" style="width:100%" data-a="addr-save">ذخیره آدرس</button>
+  </div>
+</div>
+
+<!-- ====== PRODUCT MODAL (admin) ====== -->
+<div class="modal" id="mPro" hidden>
+  <div class="mbox" style="width:min(560px,100%)">
+    <button class="mclose" data-a="mclose" aria-label="بستن"></button>
+    <div class="mh" id="mPro-title">ویرایش محصول</div>
+    <form id="fPro" novalidate>
+      <label class="lbl" for="fp-name">نام محصول</label><input class="inp" id="fp-name">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <div><label class="lbl" for="fp-cat">دسته‌بندی</label><select class="inp" id="fp-cat"></select></div>
+        <div><label class="lbl" for="fp-stock">موجودی</label><input class="inp" id="fp-stock" inputmode="numeric"></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <div><label class="lbl" for="fp-price">قیمت (تومان)</label><input class="inp" id="fp-price" inputmode="numeric"></div>
+        <div><label class="lbl" for="fp-old">قیمت قبل از تخفیف (خالی = بدون تخفیف)</label><input class="inp" id="fp-old" inputmode="numeric"></div>
+      </div>
+      <label class="lbl" for="fp-img">لینک عکس (خالی = پارچه‌ی مجازی)</label><input class="inp" id="fp-img" dir="ltr">
+      <label class="lbl" for="fp-fabric">جنس پارچه</label><input class="inp" id="fp-fabric">
+      <label class="lbl" for="fp-colors">رنگ‌ها (نام:کد رنگ، با ویرگول)</label><input class="inp" id="fp-colors">
+      <label class="lbl" for="fp-sizes">سایزها (با ویرگول)</label><input class="inp" id="fp-sizes">
+      <label class="lbl" for="fp-desc">توضیحات</label><textarea class="inp" id="fp-desc"></textarea>
+      <div class="lbl">نشان‌های محصول</div>
+      <div class="chips" id="fp-flags">
+        <label class="chip"><input type="checkbox" id="fp-mh"> ارسال از مشهد</label>
+        <label class="chip"><input type="checkbox" id="fp-fa"> تولیدی</label>
+        <label class="chip"><input type="checkbox" id="fp-ip"> خرید حضوری مشهد</label>
+        <label class="chip"><input type="checkbox" id="fp-fs"> ارسال سریع</label>
+        <label class="chip"><input type="checkbox" id="fp-am"> شگفت‌انگیز</label>
+        <label class="chip"><input type="checkbox" id="fp-ft"> منتخب</label>
+      </div>
+      <div class="ferr" id="fp-err"></div>
+      <button class="btn btn-p" style="width:100%;margin-top:14px">ذخیره محصول</button>
+    </form>
+  </div>
+</div>
+
+<!-- ====== CATEGORY MODAL (admin) ====== -->
+<div class="modal" id="mCat" hidden>
+  <div class="mbox">
+    <button class="mclose" data-a="mclose" aria-label="بستن"></button>
+    <div class="mh">دسته‌بندی</div>
+    <label class="lbl" for="fc-name">نام</label><input class="inp" id="fc-name">
+    <label class="lbl" for="fc-img">لینک عکس دایره‌ی دسته (خالی = رنگ پیش‌فرض)</label><input class="inp" id="fc-img" dir="ltr">
+    <div class="ferr" id="fc-err"></div>
+    <button class="btn btn-p" style="width:100%;margin-top:14px" data-a="cat-save">ذخیره</button>
+  </div>
+</div>
+
+<!-- ====== USER DETAILS MODAL (admin) ====== -->
+<div class="modal" id="mUser" hidden>
+  <div class="mbox" style="width:min(560px,100%)">
+    <button class="mclose" data-a="mclose" aria-label="بستن"></button>
+    <div id="userBody"></div>
+  </div>
+</div>
+
+<!-- ====== INVOICE MODAL ====== -->
+<div class="modal" id="mInv" hidden>
+  <div class="mbox">
+    <button class="mclose" data-a="mclose" aria-label="بستن"></button>
+    <div id="invBody"></div>
+  </div>
+</div>
+
+<!-- ====== SUPPORT ====== -->
+<div class="sfab"><button data-a="sup-open" aria-label="پشتیبانی آنلاین" id="supBtn"></button></div>
+<div class="schat" id="schat" hidden>
+  <div class="schat-h"><span>پشتیبانی آنلاین بهار شاپ</span><button class="ibtn" data-a="sup-close" style="color:#fff" aria-label="بستن"></button></div>
+  <div class="schat-b" id="schatB"></div>
+  <div class="schat-f" id="schatF"></div>
+</div>
+
+<div id="tst" aria-live="polite"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+'use strict';
+/* ================= HELPERS ================= */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+const money=n=>fa(Number(n||0).toLocaleString('en-US'))+' تومان';
+const rid=()=>Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-3);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ago=ts=>{const m=Math.max(1,Math.round((Date.now()-ts)/6e4));if(m<60)return fa(m)+' دقیقه پیش';const h=Math.round(m/60);if(h<24)return fa(h)+' ساعت پیش';return fa(Math.round(h/24))+' روز پیش'};
+const dt=ts=>{const d=new Date(ts);return fa(d.toLocaleDateString('fa-IR'))+' — '+fa(String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0'))};
+const validPhone=p=>/^09\d{9}$/.test(p);
+const normPhone=p=>String(p||'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/\D/g,'');
+/* icons */
+const P={
+bell:'<path d="M18 8a6 6 0 0 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/>',
+cart:'<circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/>',
+user:'<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
+users:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/>',
+search:'<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+menu:'<path d="M3 6h18M3 12h18M3 18h18"/>',
+close:'<path d="M18 6 6 18M6 6l12 12"/>',
+heart:'<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/>',
+pin:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
+truck:'<path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="18.5" r="2"/>',
+shirt:'<path d="M20.4 6 16 4l-2 3h-4L8 4 3.6 6 2 10l3 1.5V21h14v-9.5L22 10z"/>',
+store:'<path d="M3 9v12h18V9"/><path d="M3 9 5 4h14l2 5"/><path d="M9 21v-6h6v6"/>',
+star:'<path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1z"/>',
+chat:'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
+box:'<path d="m21 8-9-5-9 5v8l9 5 9-5z"/><path d="m3 8 9 5 9-5"/><path d="M12 22V13"/>',
+refresh:'<path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/>',
+trash:'<path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/>',
+edit:'<path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.1 2.1 0 0 1 3 3L12 15l-4 1 1-4z"/>',
+plus:'<path d="M12 5v14M5 12h14"/>',minus:'<path d="M5 12h14"/>',
+check:'<path d="m20 6-11 11-5-5"/>',
+chevR:'<path d="m9 18 6-6-6-6"/>',chevL:'<path d="m15 18-6-6 6-6"/>',chevD:'<path d="m6 9 6 6 6-6"/>',
+phone:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7 2 2 0 0 0 1.3 2.3 2 2 0 0 0 2.1-.5L8 10a16 16 0 0 0 6 6l.8-.8a2 2 0 0 1 2.1-.5c1.3.4 2.7 1 2.9 2.7a2 2 0 0 1-2 2.3c-6.5.6-13.7-6.6-13.1-13.1A2 2 0 0 1 7 2z"/>',
+map:'<path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4z"/><path d="M8 2v16M16 6v16"/>',
+home:'<path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/>',
+shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
+logout:'<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/>',
+grid:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+zap:'<path d="m13 2-9 12h7l-1 8 9-12h-7z"/>',
+clock:'<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+back:'<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',
+copy:'<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>',
+gift:'<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M5 12v9h14v-9"/><path d="M12 8c-2 0-5-1-5-3.5S10.5 2 12 8z"/><path d="M12 8c2 0 5-1 5-3.5S13.5 2 12 8z"/>',
+alert:'<path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/>',
+file:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/>',
+send:'<path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/>',
+eye:'<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>',
+tag:'<path d="M20.6 13.4 12 22l-9-9V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/>',
+mega:'<path d="M3 10v4l4 1 9 5V4L7 9z"/><path d="M7 15v4"/><path d="m16 8 5-2v12l-5-2"/>',
+gear:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3h.1a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
+wallet:'<rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M17 15h.01"/>'
+};
+const I=(n,s=20)=>`<svg class="ic" width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n]||''}</svg>`;
+const FABH=[350,28,150,210,40,330];
+const fab=p=>{const h=FABH[parseInt(String(p.id).replace(/\D/g,'')||'0',10)%6];return `background:radial-gradient(circle at 30% 20%,hsl(${h} 60% 92%),transparent 60%),linear-gradient(160deg,hsl(${h} 48% 86%),hsl(${h} 52% 72%)),repeating-linear-gradient(45deg,rgba(255,255,255,.18) 0 10px,transparent 10px 22px);`};
+function toast(msg,type=''){const t=document.createElement('div');t.className='toast '+type;t.innerHTML=(type==='ok'?I('check',16):type==='bad'?I('alert',16):I('heart',16))+esc(msg);$('#tst').appendChild(t);setTimeout(()=>t.remove(),3200)}
+function copyText(t){if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>toast('کپی شد ✓','ok'));else toast(t)}
+/* ================= DATA ================= */
+const CITIES=[
+['تهران',35.6892,51.389],['مشهد',36.2972,59.6067],['اصفهان',32.6546,51.668],['شیراز',29.5918,52.5837],
+['تبریز',38.08,46.2919],['کرج',35.84,50.9391],['قم',34.6416,50.8746],['اهواز',31.3183,48.6706],
+['کرمانشاه',34.3142,47.065],['ارومیه',37.5527,45.0761],['رشت',37.2808,49.5832],['همدان',34.7992,48.5146],
+['کرمان',30.2839,57.0834],['یزد',31.8974,54.3569],['اردبیل',38.2498,48.2933],['بندرعباس',27.1865,56.2808],
+['اراک',34.0954,48.6806],['زنجان',36.6736,48.4787],['ساری',36.5633,53.06],['قزوین',36.2797,50.0049],
+['خرم‌آباد',33.4878,48.3558],['سنندج',35.3219,46.9862],['بوشهر',28.9234,50.8203],['گرگان',36.8427,54.4441],
+['کیش',26.5578,53.9804],['کاشان',33.985,51.4103],['دزفول',32.3813,48.4061],['نجف‌آباد',32.6345,51.3668],
+['سمنان',35.5729,53.3971],['شاهرود',36.4181,54.9763],['ملایر',34.2999,48.7195],['مرودشت',29.8742,52.8025],
+['زابل',31.0286,61.5011],['بجنورد',37.4747,57.329],['ایلام',33.6374,46.4227],['یاسوج',30.6682,51.5877]];
+const SORTS=[['rel','مرتبط‌ترین'],['views','پربازدیدترین'],['new','جدیدترین'],['sold','پرفروش‌ترین'],['cheap','ارزان‌ترین'],['exp','گران‌ترین'],['off','بیشترین تخفیف'],['fast','سریع‌ترین ارسال'],['sug','پیشنهاد خریداران'],['feat','منتخب']];
+const CHIPS=[['am','شگفت‌انگیز','zap'],['mh','ارسال از مشهد','truck'],['fa','تولیدی','shirt'],['ip','خرید حضوری مشهد','store'],['fs','ارسال سریع','zap'],['ft','منتخب','star']];
+const ST={pending:['در انتظار بررسی','clock'],processing:['در حال پردازش','refresh'],shipped:['ارسال شد','truck'],delivered:['تحویل شد','check'],returned:['مرجوع شد','back'],canceled:['لغو شد','close']};
+const TL=['pending','processing','shipped','delivered'];
+const FAQS=[
+['ارسال سفارش‌ها از کجاست؟','بخش عمده‌ی کالاها از مشهد و مستقیم از تولیدی ارسال می‌شود؛ کالاهایی که نشان «ارسال از مشهد» یا «تولیدی» دارند.'],
+['امکان خرید حضوری هست؟','بله؛ کالاهایی که نشان «خرید حضوری مشهد» دارند را می‌توانید حضوری هم ببینید و خرید کنید.'],
+['چطور سایز درست را انتخاب کنم؟','در صفحه‌ی هر محصول، سایزبندی و جنس پارچه آمده؛ اگر مردد هستید از پشتیبانی آنلاین بپرسید.'],
+['هزینه و زمان ارسال چقدره؟','پس از نهایی شدن هماهنگی ارسال، هزینه و زمان دقیق به شما اعلام می‌شود؛ کالاهای «ارسال سریع» در اولویت‌اند.'],
+['اگه کالا ناموجود بود چی‌کار کنم؟','دکمه‌ی «خبرم کن وقتی موجود شد» رو بزن؛ به‌محض موجود شدن از طریق پیغام‌های حسابت خبرت می‌کنیم.'],
+['کد تخفیف کجا رو نشون بدم؟','کدهای تخفیف داخل زنگوله‌ی بالای سایت و بخش پیغام‌های حسابت میاد؛ موقع ثبت سفارش واردش کن.']];
+const KP='bs3_';
+const db={g:(k,d)=>{try{const v=localStorage.getItem(KP+k);return v?JSON.parse(v):d}catch(e){return d}},s:(k,v)=>{try{localStorage.setItem(KP+k,JSON.stringify(v))}catch(e){}}};
+let S;
+function seed(){
+  const now=Date.now(),D=864e5;
+  const cats=[
+    {id:'c1',name:'پیراهن مجلسی',img:'https://picsum.photos/seed/bscat1/400/400'},
+    {id:'c2',name:'مانتو',img:'https://picsum.photos/seed/bscat2/400/400'},
+    {id:'c3',name:'شومیز و بلوز',img:'https://picsum.photos/seed/bscat3/400/400'},
+    {id:'c4',name:'دامن',img:'https://picsum.photos/seed/bscat4/400/400'},
+    {id:'c5',name:'پالتو و کاپشن',img:'https://picsum.photos/seed/bscat5/400/400'},
+    {id:'c6',name:'راحتی و کتان',img:'https://picsum.photos/seed/bscat6/400/400'}];
+  const products=[
+    {id:'p1',name:'پیراهن مجلسی ساتن «شبنم»',cat:'c1',price:2480000,old:3100000,stock:8,sold:124,views:982,colors:[['عسلی','#C8A165'],['زرشکی','#7C1E3C'],['مشکی','#23211F']],sizes:['S','M','L','XL'],fabric:'ساتن ترک درجه یک',desc:'پیراهن مجلسی ساتن با برش Aخط و آستین بلند؛ انتخابی پرقدرت برای مهمانی‌های شب.',mh:1,ip:1,fs:1,am:1,ft:1,img:'',ts:now-40*D},
+    {id:'p2',name:'پیراهن مجلسی کرپ «آوا»',cat:'c1',price:1980000,old:0,stock:12,sold:86,views:640,colors:[['سرمه‌ای','#2A3550'],['گلبهی','#E8B7B0'],['مشکی','#23211F']],sizes:['S','M','L'],fabric:'کرپ مازجرابی',desc:'کرپ خنک با ریزدوزی دست‌دوز روی بالاتنه؛ سبک و مجلسی.',mh:0,ip:1,img:'',ts:now-32*D},
+    {id:'p3',name:'مانتو کرپ تابستانی «نیلوفر»',cat:'c2',price:1350000,old:1590000,stock:20,sold:210,views:1240,colors:[['کرم','#E9DCC8'],['یشمی','#7BA98D']],sizes:['38','40','42','44','46'],fabric:'کرپ نخی',desc:'مانتو راحتی تابستانی با جیب مخفی و پارچه‌ی نفس‌کش.',fa:1,mh:1,ip:1,fs:1,img:'',ts:now-25*D},
+    {id:'p4',name:'مانتو لینی «بهار»',cat:'c2',price:1890000,old:2250000,stock:6,sold:58,views:700,colors:[['شتری','#B09272'],['مشکی','#23211F']],sizes:['38','40','42','44'],fabric:'لین',desc:'مانتو لینی با یقه انگلیسی؛ رسمی و روزمره.',fa:1,am:1,img:'',ts:now-15*D},
+    {id:'p5',name:'شومیز ساتن «ژیوار»',cat:'c3',price:890000,old:0,stock:25,sold:176,views:900,colors:[['گلبهی','#E8B7B0'],['مشکی','#23211F'],['کرم','#E9DCC8']],sizes:['S','M','L','XL'],fabric:'ساتن',desc:'شومیز ساتن با مچ کم‌عرض؛ با شلوار پارچه‌ای یک ست بی‌نقص می‌شه.',fs:1,ft:1,mh:1,img:'',ts:now-12*D},
+    {id:'p6',name:'شومیز کتان «رها»',cat:'c3',price:760000,old:0,stock:0,sold:95,views:520,colors:[['سفید','#F4F1EA'],['آبی نیلی','#5B7BA6']],sizes:['S','M','L'],fabric:'کتان',desc:'شومیز کتان خنک با دوخت تمیز؛ محبوب‌ترین انتخاب روزمره.',fa:1,ip:1,img:'',ts:now-30*D},
+    {id:'p7',name:'بلوز بافت «دلنواز»',cat:'c3',price:980000,old:1150000,stock:14,sold:132,views:810,colors:[['شتری','#B09272'],['سرمه‌ای','#2A3550'],['کرم','#E9DCC8']],sizes:['فری‌سایز'],fabric:'بافت آکریلیک نرم',desc:'بلوز بافت گرم با یقه گرد؛ برای عصرهای خنک بهار.',am:1,fs:1,img:'',ts:now-9*D},
+    {id:'p8',name:'دامن پلیسه «ستاره»',cat:'c4',price:1120000,old:0,stock:9,sold:77,views:590,colors:[['مشکی','#23211F'],['زرشکی','#7C1E3C']],sizes:['S','M','L','XL'],fabric:'کرپ پلیسه',desc:'دامن پلیسه‌ی نیم‌قلم با کشباف کمر؛ راحت و خوش‌افت.',mh:1,img:'',ts:now-20*D},
+    {id:'p9',name:'دامن جین «مهر»',cat:'c4',price:890000,old:0,stock:16,sold:143,views:720,colors:[['آبی تیره','#33415C'],['آبی روشن','#8FA9C6']],sizes:['36','38','40','42'],fabric:'جین سفت',desc:'دامن جین مدلبندی‌شده با پاچه‌ی جلوچین.',ip:1,fs:1,img:'',ts:now-18*D},
+    {id:'p10',name:'پالتو پشمی «آرامش»',cat:'c5',price:3850000,old:4300000,stock:3,sold:31,views:850,colors:[['شتری','#B09272'],['زغالی','#37342F']],sizes:['M','L','XL'],fabric:'پشم-موهر',desc:'پالتو بلند پشمی با آستر ساتن؛ گرمای زمستون بهار.',fa:1,ft:1,mh:1,img:'',ts:now-8*D},
+    {id:'p11',name:'کاپشن پافر «سپهر»',cat:'c5',price:2150000,old:2870000,stock:11,sold:168,views:1300,colors:[['مشکی','#23211F'],['کرم','#E9DCC8'],['سرمه‌ای','#2A3550']],sizes:['S','M','L','XL'],fabric:'نیلون آب‌گریز',desc:'کاپشن پافر سبک با پرکن میکروفیبر؛ ضدآب و بادبند.',am:1,fs:1,mh:1,img:'',ts:now-5*D},
+    {id:'p12',name:'ست راحتی کتان «دورو»',cat:'c6',price:1450000,old:0,stock:18,sold:154,views:660,colors:[['طوسی دودی','#6E6A6F'],['کرم','#E9DCC8']],sizes:['M','L','XL'],fabric:'کتان-پنبه',desc:'ست دوتیکه‌ی راحتی برای خانه و مهمونی‌های خودمونی.',fa:1,mh:1,ip:1,img:'',ts:now-10*D},
+    {id:'p13',name:'تونیک کتان «سرو»',cat:'c6',price:940000,old:0,stock:0,sold:64,views:430,colors:[['یشمی','#7BA98D'],['شتری','#B09272']],sizes:['فری‌سایز'],fabric:'کتان',desc:'تونیک آزاد کتان با جیب جلو؛ ترکیب‌پذیر با همه‌چیز.',fa:1,img:'',ts:now-26*D},
+    {id:'p14',name:'پیراهن مجلسی مخمل «رخسار»',cat:'c1',price:3200000,old:3640000,stock:5,sold:49,views:1010,colors:[['زرشکی','#7C1E3C'],['یشمی','#7BA98D'],['مشکی','#23211F']],sizes:['S','M','L'],fabric:'مخمل طلقی',desc:'پیراهن مخمل با دامن کلوش و براق‌دوزی یقه؛ شب‌های خاص.',mh:1,ft:1,am:1,img:'',ts:now-3*D},
+    {id:'p15',name:'مانتو جلوبسته «ترنج»',cat:'c2',price:2050000,old:0,stock:7,sold:52,views:480,colors:[['شتری','#B09272'],['عسلی','#C8A165']],sizes:['38','40','42','44'],fabric:'کرپ وسکوز',desc:'مانتو جلوبسته‌ی مجلسی با کمربند پارچه‌ای.',fa:1,img:'',ts:now-6*D},
+    {id:'p16',name:'شومیز حریر «آبنوس»',cat:'c3',price:1090000,old:0,stock:13,sold:88,views:610,colors:[['مشکی','#23211F'],['گلبهی','#E8B7B0']],sizes:['S','M','L'],fabric:'حریر',desc:'شومیز حریر براق با آستین پفکی؛ نیمه‌مجلسی.',fs:1,mh:1,img:'',ts:now-4*D}];
+  return {cats,products,
+    collections:[{id:'col1',name:'انتخاب مجلسی بهار',items:['p1','p2','p14'],cover:''},{id:'col2',name:'استایل روزمره',items:['p3','p5','p6','p13'],cover:''},{id:'col3',name:'گرمای زمستون',items:['p10','p11','p7'],cover:''},{id:'col4',name:'راحتی خانه',items:['p12','p8'],cover:''}],
+    orders:[],users:[],codes:[{code:'BAHR10',off:10,ts:now}],
+    reviews:[
+      {id:rid(),pid:'p1',name:'نگار',rating:5,text:'جنسش عالیه، دقیقاً مثل عکسه. بسته‌بندی هم خیلی شیک بود 🌷',reply:'قربونت مهربون؛ لباس زیبا بر تنت 🌷',ts:now-14*D},
+      {id:rid(),pid:'p3',name:'سارا',rating:4,text:'مدلش قشنگه ولی کاش رنگ بیشتری داشت.',reply:'',ts:now-11*D},
+      {id:rid(),pid:'p11',name:'مینا',rating:5,text:'سریع ارسال شد از مشهد، سایزبندی هم دقیق بود.',reply:'',ts:now-6*D},
+      {id:rid(),pid:'p14',name:'الهه',rating:5,text:'مخملش خیلی باکیفیت بود، همه تعریف کردن.',reply:'',ts:now-2*D}],
+    chats:[{id:rid(),phone:'09150000001',msgs:[{from:'user',text:'سلام، پیراهن شبنم سایز M موجوده؟',ts:now-3*36e5}],unread:1}],
+    restock:[{id:rid(),pid:'p6',phone:'09150000002',ts:now-4*D,done:false}],
+    notifs:[
+      {id:rid(),target:'all',type:'discount',title:'🎁 کد تخفیف ویژه‌ی بهار',body:'با کد BAHR10 ده‌درصد تخفیف روی خریدت از بهار شاپ بگیر.',code:'BAHR10',off:10,ts:now-2*D,reads:[]},
+      {id:rid(),target:'all',type:'broadcast',title:'🌷 تازه‌های این هفته رسید',body:'پیراهن مخمل «رخسار» و کاپشن «سپهر» به فروشگاه اضافه شدن — یه نگاه بنداز!',ts:now-1*D,reads:[]}],
+    settings:{tel:'۰۹۱۵۰۰۰۰۰۰۰',tg:'bahardress',insta:'bahardress',hours:'همه‌روزه ۹ تا ۲۱'},
+    v:3};
+}
+S=db.g('state',null);
+if(!S||S.v!==3){S=seed();db.s('state',S)}
+if(!S.collections)S.collections=[{id:'col1',name:'انتخاب مجلسی بهار',items:['p1','p2','p14'],cover:''},{id:'col2',name:'استایل روزمره',items:['p3','p5','p6','p13'],cover:''},{id:'col3',name:'گرمای زمستون',items:['p10','p11','p7'],cover:''},{id:'col4',name:'راحتی خانه',items:['p12','p8'],cover:''}];
+const save=()=>{db.s('state',S)};
+const P_BY=id=>S.products.find(p=>p.id===id);
+const CAT_BY=id=>S.cats.find(c=>c.id===id);
+const offP=p=>p.old>p.price?Math.round((1-p.price/p.old)*100):0;
+let sess=db.g('sess',null);
+const me=()=>sess?S.users.find(u=>u.id===sess.uid):null;
+const adminU=()=>S.users.find(u=>u.role==='admin')||null;
+function setSess(u){sess=u?{uid:u.id}:null;db.s('sess',sess)}
+async function hashP(p,salt){const d=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('bs3|'+salt+'|'+p));return[...new Uint8Array(d)].map(b=>b.toString(16).padStart(2,'0')).join('')}
+/* ================= NOTIFS ================= */
+function pushN(target,n){S.notifs.unshift({id:rid(),target,ts:Date.now(),reads:[],...n});save()}
+const myNotifs=()=>{const u=me();return u?S.notifs.filter(n=>n.target==='all'||n.target==='uid:'+u.id||n.target==='phone:'+u.phone):[]};
+const unreadN=()=>{const u=me();return u?myNotifs().filter(n=>!n.reads.includes(u.id)).length:0};
+function badge(){
+  const bd=$('#bdot'),cd=$('#cdot'),un=unreadN();
+  if(bd){bd.textContent=fa(un);bd.hidden=!un}
+  if(cd){cd.textContent=fa(cart.length);cd.hidden=!cart.length}
+}
+/* ================= CART ================= */
+let cart=db.g('cart',[]);
+function saveCart(){db.s('cart',cart);badge()}
+function addCart(pid,color,size,qty=1){const p=P_BY(pid);if(!p)return;if(p.stock<=0){toast('این کالا فعلاً ناموجوده 😔','bad');return}const ex=cart.find(c=>c.pid===pid&&c.color===color&&c.size===size);if(ex)ex.qty=Math.min(ex.qty+qty,p.stock);else cart.push({pid,color,size,qty});saveCart();toast('به سبد خرید اضافه شد 🛍','ok')}
+function cartTotal(){return cart.reduce((t,c)=>{const p=P_BY(c.pid);return t+(p?p.price*c.qty:0)},0)}
+/* ================= MODALS ================= */
+const openM=id=>{$(id).hidden=false;document.body.style.overflow='hidden'};
+const closeM=id=>{$(id).hidden=true;document.body.style.overflow=''};
+$$('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m){m.hidden=true;document.body.style.overflow=''}}));
+/* ================= AUTH ================= */
+let otpCtx=null;
+function showAv(id){const sign=(id==='choose'||id==='pass'||id==='reg'),view=sign?'sign':id;
+  $$('.av').forEach(v=>v.hidden=true);const v=$('#av-'+view);if(v)v.hidden=false;
+  const mode=id==='reg'?'reg':'login';
+  if(sign){const sg=$('#sg');if(sg)sg.dataset.mode=mode}
+  const box=$('#mAuth .mbox');if(box){box.dataset.view=view;box.dataset.mode=sign?mode:'';box.scrollTop=0}}
+function openAuth(view='choose'){openM('#mAuth');showAv(view)}
+function openAcc(){if(me()){if(location.hash==='#/account')renderAccount();else location.hash='#/account'}else{openAuth('choose');toast('برای دیدن حسابت اول وارد شو 🌷')}}
+function postLogin(u){badge();if(location.hash==='#/account')renderAccount();else router();if(!u.completed)setTimeout(openComp,600)}
+async function verifyPass(ph,pw){const u=S.users.find(x=>x.phone===ph);if(!u||!u.pass)return null;return(await hashP(pw,ph))===u.pass?u:null}
+/* complete profile */
+function openComp(){const u=me();if(!u)return;$('#cp-name').value=u.name||'';
+  const y=$('#cp-y'),m=$('#cp-m'),d=$('#cp-d');
+  y.innerHTML='<option value="">سال</option>'+Array.from({length:51},(_,i)=>{const yy=1390-i;return `<option value="${yy}">${fa(yy)}</option>`}).join('');
+  m.innerHTML='<option value="">ماه</option>'+['فروردین','اردیبهشت','خرداد','تیر','مرداد','شهریور','مهر','آبان','آذر','دی','بهمن','اسفند'].map((x,i)=>`<option value="${i+1}">${x}</option>`).join('');
+  d.innerHTML='<option value="">روز</option>'+Array.from({length:31},(_,i)=>`<option value="${i+1}">${fa(i+1)}</option>`).join('');
+  if(u.birth){const[b,mo,da]=u.birth.split('/');if(y.querySelector(`option[value="${b}"]`))y.value=b;if(mo)m.value=+mo;if(da)d.value=+da}
+  $('#cp-nid').value=u.nid||'';$('#cp-mail').value=u.email||'';openM('#mComp')}
+$('#fComp').addEventListener('submit',e=>{e.preventDefault();const u=me();if(!u)return;
+  const nid=$('#cp-nid').value.trim();
+  if(nid&&!/^\d{10}$/.test(nid)){$('#cp-err').textContent='کد ملی باید ۱۰ رقم باشه.';return}
+  u.name=$('#cp-name').value.trim()||u.name;u.nid=nid;u.birth=[$('#cp-y').value,$('#cp-m').value,$('#cp-d').value].filter(Boolean).join('/')||'';u.email=$('#cp-mail').value.trim();u.completed=true;save();closeM('#mComp');toast('حسابت کامل شد ✨','ok');if(location.hash.includes('account'))renderAccount()});
+/* auth forms */
+$('#fPass').addEventListener('submit',async e=>{e.preventDefault();const ph=normPhone($('#lp-phone').value);
+  if(!validPhone(ph)){$('#lp-err').textContent='شماره موبایل واردشده معتبر نیست.';return}
+  const u=await verifyPass(ph,$('#lp-pass').value);
+  if(!u){$('#lp-err').textContent='شماره موبایل یا رمز عبور اشتباه است.';return}
+  setSess(u);closeM('#mAuth');toast('خوش اومدی '+u.name+' 🌷','ok');postLogin(u)});
+$('#fReg').addEventListener('submit',async e=>{e.preventDefault();const ph=normPhone($('#rg-phone').value),nm=$('#rg-name').value.trim(),pw=$('#rg-pass').value;
+  if(nm.length<3){$('#rg-err').textContent='نام و نام‌خانوادگی خود را کامل وارد کنید.';return}
+  if(!validPhone(ph)){$('#rg-err').textContent='شماره موبایل واردشده معتبر نیست.';return}
+  if(pw.length<6){$('#rg-err').textContent='رمز عبور باید حداقل ۶ کاراکتر باشد.';return}
+  if(S.users.find(x=>x.phone===ph)){$('#rg-err').textContent='با این شماره قبلاً ثبت‌نام شده است؛ لطفاً وارد شوید.';return}
+  const u={id:rid(),phone:ph,name:nm,pass:await hashP(pw,ph),nid:'',birth:'',email:'',role:'user',completed:false,addresses:[],favs:[],ts:Date.now()};
+  S.users.push(u);save();setSess(u);closeM('#mAuth');toast('ثبت‌نام موفق! خوش اومدی 🌷','ok');postLogin(u)});
+/* OTP boxes */
+function startResend(){const b=$('#otpResend');if(!b)return;let t=30;b.disabled=true;b.textContent='ارسال مجدد کد ('+fa(t)+')';clearInterval(b._tm);b._tm=setInterval(()=>{t--;if(t<=0){clearInterval(b._tm);b.disabled=false;b.textContent='ارسال مجدد کد'}else b.textContent='ارسال مجدد کد ('+fa(t)+')'},1000)}
+function bindOtp(zone,cb){const box=$(zone);if(!box)return;const ins=$$('.otp-i',box);
+  ins.forEach((inp,i)=>{
+    inp.addEventListener('input',()=>{inp.value=inp.value.replace(/\D/g,'').slice(-1);inp.classList.toggle('fill',!!inp.value);if(inp.value&&i<ins.length-1)ins[i+1].focus();
+      const code=ins.map(x=>x.value).join('');if(code.length===5)setTimeout(()=>cb(code,box),250)});
+    inp.addEventListener('keydown',e=>{if(e.key==='Backspace'&&!inp.value&&i>0)ins[i-1].focus()})})}
+bindOtp('#otpBoxes',(code,box)=>{
+  if(!otpCtx)return;
+  if(code===otpCtx.code){$('#otpOk').classList.add('on');
+    setTimeout(()=>{let u=S.users.find(x=>x.phone===otpCtx.phone);
+      if(!u){u={id:rid(),phone:otpCtx.phone,name:'کاربر بهار',pass:'',nid:'',birth:'',email:'',role:'user',completed:false,addresses:[],favs:[],ts:Date.now()};S.users.push(u);save()}
+      setSess(u);closeM('#mAuth');toast('خوش اومدی '+u.name+' 🌷','ok');postLogin(u)},700)}
+  else{box.classList.add('err');setTimeout(()=>{box.classList.remove('err');$$('.otp-i',box).forEach(i=>{i.value='';i.classList.remove('fill')});$$('.otp-i',box)[0].focus()},450)}});
+bindOtp('#fgBoxes',(code,box)=>{
+  if(otpCtx&&code===otpCtx.code&&otpCtx.ctx==='reset'){$('#fgOk').classList.add('on');setTimeout(()=>{$('#fg-step2').hidden=true;$('#fg-step3').hidden=false},700)}
+  else{box.classList.add('err');setTimeout(()=>{box.classList.remove('err');$$('.otp-i',box).forEach(i=>i.value='')},450)}});
+/* ================= HEADER BIND ================= */
+$('#burger').innerHTML=I('menu');$('#bellBtn').insertAdjacentHTML('afterbegin',I('bell'));$('#cartBtn').insertAdjacentHTML('afterbegin',I('cart'));$('#accBtn').innerHTML=I('user');
+$('.srch>.ibtn').innerHTML=I('search');$$('.mclose').forEach(b=>b.innerHTML=I('close',18));$('#cd .drawer-h .ibtn').innerHTML=I('close');$('#schat .schat-h .ibtn').innerHTML=I('close');$('#supBtn').innerHTML=I('chat',26);
+$$('[data-ic]').forEach(el=>el.innerHTML=I(el.dataset.ic,24));
+$('#burger').addEventListener('click',()=>{const nv=$('#nv'),open=nv.style.display==='flex';
+  nv.style.cssText=open?'':'display:flex;position:absolute;top:64px;right:12px;left:12px;background:var(--sf);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh);padding:10px;flex-direction:column;z-index:95';
+  $('#burger').setAttribute('aria-expanded',String(!open))});
+$('#nv').addEventListener('click',e=>{if(e.target.closest('a,button')){$('#nv').style.cssText='';$('#burger').setAttribute('aria-expanded','false')}});
+$('#q').addEventListener('input',()=>{const v=$('#q').value.trim();const r=$('#sres');
+  if(v.length<2){r.hidden=true;return}
+  const res=S.products.filter(p=>p.name.includes(v)||(CAT_BY(p.cat)||{name:''}).name.includes(v)).slice(0,6);
+  r.innerHTML=res.length?res.map(p=>`<a href="#/p/${p.id}"><span>${esc(p.name)}</span><b>${money(p.price)}</b></a>`).join(''):'<a>چیزی پیدا نشد 🥲</a>';r.hidden=false});
+$('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){const v=$('#q').value.trim();if(v){$('#sres').hidden=true;location.hash='#/search/'+encodeURIComponent(v)}}});
+$('#sres').addEventListener('click',()=>{$('#sres').hidden=true});
+document.addEventListener('click',e=>{if(!e.target.closest('.srch'))$('#sres').hidden=true;if(!e.target.closest('#bellp')&&!e.target.closest('#bellBtn'))$('#bellp').hidden=true});
+/* bell panel */
+function renderBell(){const u=me(),list=myNotifs();
+  $('#bellp').innerHTML=`<div class="bp-h"><b>پیغام‌ها ${unreadN()?`<span class="unb">${fa(unreadN())} جدید</span>`:''}</b><button class="a-link" data-a="read-all">خواندن همه</button></div>
+  ${u?list.length?list.slice(0,12).map(n=>nfpRow(n)).join(''):'<div class="empty" style="padding:24px"><p>هنوز پیغامی نداری 🕊</p></div>':'<div class="empty" style="padding:24px"><p>برای دیدن پیغام‌ها وارد حسابت شو.</p><button class="btn btn-p btn-sm" data-a="open-auth" style="margin-top:10px">ورود</button></div>'}
+  ${u&&list.length?'<div style="text-align:center;margin-top:8px"><a class="a-link" href="#/account" data-tabjump="msgs">همه‌ی پیغام‌ها در پروفایل</a></div>':''}`;
+  $$('#bellp [data-ic]').forEach(el=>el.innerHTML=I(el.dataset.ic,18))}
+function nfpRow(n){const ic={discount:'gift',restock:'box',broadcast:'mega',order:'truck'}[n.type]||'mega';
+  return `<div class="nfp-i ${n.reads.includes(me()?.id)?'':'new'}"><span class="nfp-ic" data-ic="${ic}"></span><div style="flex:1"><b style="display:block;font-size:13.5px">${esc(n.title)}</b><span style="color:var(--ink2);font-size:12.5px">${esc(n.body)}</span>
+  ${n.code?`<span class="msgchip" style="margin-top:6px">${I('tag',13)}<b dir="ltr">${esc(n.code)}</b> · ${fa(n.off)}٪ <button class="ib" data-a="copy-code" data-c="${esc(n.code)}" aria-label="کپی" style="width:26px;height:26px">${I('copy',13)}</button></span>`:''}
+  <span style="display:block;font-size:11px;color:var(--ink2);margin-top:4px">${ago(n.ts)}</span></div></div>`}
+/* ================= CAROUSEL & TILT ================= */
+function bindRows(scope){$$('.hrow',scope).forEach(row=>{
+  row.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;row._sx=e.clientX;row._sl=row.scrollLeft;row._moved=false});
+  row.addEventListener('pointermove',e=>{if(row._sx==null)return;const dx=e.clientX-row._sx;if(Math.abs(dx)<=4)return;
+    if(!row.classList.contains('drag')){row.classList.add('drag');try{row.setPointerCapture(e.pointerId)}catch(err){}}
+    row._moved=true;row.scrollLeft=row._sl+dx});
+  const up=()=>{row.classList.remove('drag');row._sx=null};row.addEventListener('pointerup',up);row.addEventListener('pointercancel',up);
+  row.addEventListener('dragstart',e=>e.preventDefault());
+  row.style.userSelect='none';row.style.webkitUserSelect='none';
+  row.addEventListener('click',e=>{if(row._moved){e.preventDefault();e.stopPropagation();row._moved=false}},true)})}
+function rowBtn(scope){$$('[data-a="rowprev"],[data-a="rownext"]',scope).forEach(b=>b.addEventListener('click',()=>{const r=$('#'+b.dataset.t);if(r)r.scrollBy({left:b.dataset.a==='rownext'?-360:360,behavior:RM?'auto':'smooth'})}))}
+function bindTilt(scope){if(RM||matchMedia('(hover:none)').matches)return;$$('.pc',scope).forEach(c=>{
+  c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${x*5}deg) rotateX(${-y*5}deg)`});
+  c.addEventListener('mouseleave',()=>{c.style.transform=''})})}
+/* ================= CARD ================= */
+function flagChips(p){const f=[];if(p.mh)f.push('مشهد');if(p.fa)f.push('تولیدی');if(p.ip)f.push('حضوری');if(p.fs)f.push('سریع');return f.slice(0,3).map(x=>`<span>${x}</span>`).join('')}
+function cardHTML(p,cls=''){const off=offP(p),out=p.stock<=0,fav=me()&&me().favs.includes(p.id);
+  return `<article class="pc ${cls}" data-pid="${p.id}">
+  <a class="pc-hit" href="#/p/${p.id}" style="display:block">
+    <div class="im">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" onerror="this.remove()">`:`<div class="fab" style="${fab(p)}"></div>`}
+    ${out?'<span class="achip" style="background:#6E5A64">ناموجود</span>':off?`<span class="achip">${fa(off)}٪ تخفیف</span>`:''}
+    <span class="pchip">${off?`<del>${fa(p.old.toLocaleString('en-US'))}</del>`:''}${fa(p.price.toLocaleString('en-US'))} تومان</span>
+    <span class="bchip">${flagChips(p)}</span>
+    <span class="pc-ov"><span class="pc-t">${esc(p.name)}</span><span class="pc-m">${(CAT_BY(p.cat)||{}).name||''} · ${fa(p.colors.length)} رنگ</span></span>
+    </div></a>
+  <button class="pc-cta ${out?'out':''}" data-a="${out?'restock-req':'addcart'}" data-id="${p.id}">${out?I('bell',16)+' خبرم کن وقتی موجود شد':I('cart',17)+' افزودن به سبد'}</button>
+  <button class="ib favb" data-a="fav" data-id="${p.id}" aria-label="علاقه‌مندی" style="position:absolute;top:54px;left:10px;background:#fffd;border-radius:50%;width:34px;height:34px;color:${fav?'var(--rose)':'var(--ink2)'}">${I('heart',16)}</button>
+  </article>`}
+/* ================= TOOLBAR ================= */
+let T={sort:'rel',chips:new Set(),showOut:false,q:''};
+function rerenderList(){const h=location.hash||'';
+  if(h.startsWith('#/cat/'))renderCat(h.split('/')[2]);
+  else if(h.startsWith('#/deals'))renderDeals();
+  else if(h.startsWith('#/search/'))renderSearch(h.split('/')[2])}
+function toolbarHTML(){return `<div class="tools">
+  <label style="display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--ink2)">${I('refresh',16)}<select class="sel" id="tsort" aria-label="مرتب‌سازی">${SORTS.map(s=>`<option value="${s[0]}" ${T.sort===s[0]?'selected':''}>${s[1]}</option>`).join('')}</select></label>
+  <div class="chips">${CHIPS.map(c=>`<button class="chip ${T.chips.has(c[0])?'on':''}" data-a="tchip" data-k="${c[0]}">${I(c[2],15)} ${c[1]}</button>`).join('')}</div>
+  <button class="sw ${T.showOut?'on':''}" data-a="toggle-out"><i></i> نمایش کالاهای ناموجود</button>
+  <span class="cnt" id="tcount"></span></div>`}
+function applyFilter(list){
+  let r=[...list];
+  if(!T.showOut)r=r.filter(p=>p.stock>0);
+  if(T.chips.has('am'))r=r.filter(p=>p.am||offP(p)>0);
+  if(T.chips.has('mh'))r=r.filter(p=>p.mh);
+  if(T.chips.has('fa'))r=r.filter(p=>p.fa);
+  if(T.chips.has('ip'))r=r.filter(p=>p.ip);
+  if(T.chips.has('fs'))r=r.filter(p=>p.fs);
+  if(T.chips.has('ft'))r=r.filter(p=>p.ft);
+  const s=T.sort;
+  r.sort((a,b)=>{switch(s){
+    case 'views':return b.views-a.views;
+    case 'new':return b.ts-a.ts;
+    case 'sold':return b.sold-a.sold;
+    case 'cheap':return a.price-b.price;
+    case 'exp':return b.price-a.price;
+    case 'off':return offP(b)-offP(a);
+    case 'fast':return (b.fs?1:0)-(a.fs?1:0);
+    case 'sug':return (b.sold*2+(me()&&me().favs.includes(b.id)?5:0))-(a.sold*2+(me()&&me().favs.includes(a.id)?5:0));
+    case 'feat':return (b.ft?1:0)-(a.ft?1:0)||b.sold-a.sold;
+    default:{const q=T.q.trim();if(q){const sc=p=>(p.name.includes(q)?3:0)+((CAT_BY(p.cat)||{name:''}).name.includes(q)?2:0)+((p.desc||'').includes(q)?1:0);return sc(b)-sc(a)}
+      return (b.am?1:0)-(a.am?1:0)||b.sold-a.sold}}});
+  return r}
+/* ================= RENDER: HOME ================= */
+let heroT=null,dealT=null;
+function renderHome(){
+  clearInterval(heroT);clearInterval(dealT);
+  const slides=[
+    {h:'بهارِ تازه، استایلِ تازه',p:'جدیدترین لباس‌های زنانه، مستقیم از تولیدی به کمدت.',b:'خرید پیراهن مجلسی',href:'#/cat/c1',g:'radial-gradient(circle at 70% 30%,rgba(193,58,107,.5),transparent 55%),linear-gradient(140deg,#F9E3EC,#F6D3B8)'},
+    {h:'ارسال از مشهد، از دلِ تولیدی',p:'کالاهای تولیدی‌دار بدون واسطه؛ سریع‌تر و با‌کیفیت‌تر.',b:'مانتوها رو ببین',href:'#/cat/c2',g:'radial-gradient(circle at 30% 70%,rgba(185,138,47,.4),transparent 55%),linear-gradient(140deg,#EFE0C8,#E3C4CB)'},
+    {h:'شگفت‌انگیزهای امروز 🎁',p:'تخفیف‌های محدود هر روز، تا نیمه‌شب!',b:'دیدن تخفیف‌ها',href:'#/deals',g:'radial-gradient(circle at 60% 60%,rgba(30,158,106,.35),transparent 55%),linear-gradient(140deg,#F9DCE5,#DFE9F5)'}];
+  const deals=S.products.filter(p=>p.am||offP(p)>0).slice(0,12);
+  const recent=(db.g('rv',[]).map(P_BY).filter(Boolean)).slice(0,10);
+  app.innerHTML=`
+  <!-- HERO -->
+  <section class="hero" aria-label="بنر اصلی">
+    ${slides.map((s,i)=>`<div class="slide ${i===0?'on':''}" style="background:${s.g}"><div class="slide-in"><h1>${s.h}</h1><p>${s.p}</p><a class="btn btn-p" href="${s.href}">${s.b} ${I('chevL',17)}</a></div><div class="slide-art fab" style="${fab({id:'p'+(i+3)})}"></div></div>`).join('')}
+    <button class="hero-ar" style="right:16px" data-a="hero-prev" aria-label="قبلی">${I('chevR')}</button>
+    <button class="hero-ar" style="left:16px" data-a="hero-next" aria-label="بعدی">${I('chevL')}</button>
+    <div class="hero-dots">${slides.map((_,i)=>`<button class="hdot ${i===0?'on':''}" data-a="hero-dot" data-i="${i}" aria-label="اسلاید ${fa(i+1)}"></button>`).join('')}</div>
+  </section>
+  <!-- MARQUEE -->
+  <div class="mq" aria-hidden="true"><div class="mq-in">${('<span>'+I('truck',15)+' ارسال سریع از مشهد</span><span>'+I('shirt',15)+' تولید اختصاصی بدون واسطه</span><span>'+I('store',15)+' خرید حضوری در مشهد</span><span>'+I('gift',15)+' کد تخفیف برای مشتریان ثابت</span><span>'+I('zap',15)+' تازه‌های این هفته</span>').repeat(2)}</div></div>
+  <!-- CATEGORIES -->
+  <section class="sec wrap" id="cats" aria-label="دسته‌بندی‌ها">
+    <div class="sec-h"><h2>دسته‌بندی‌ها</h2></div>
+    <div class="cbtns">${S.cats.map(c=>{return `<a class="cbtn" href="#/cat/${c.id}"><span class="cc">${c.img?`<img src="${esc(c.img)}" alt="${esc(c.name)}" loading="lazy" onerror="this.remove()">`:''}<span class="cl" style="background:linear-gradient(150deg,var(--rose),var(--rose-d))">${esc(c.name[0])}</span></span><span>${esc(c.name)}</span></button>`}).join('')}</div>
+  </section>
+  <!-- DEALS -->
+  <section class="sec wrap" aria-label="شگفت‌انگیز">
+    <div class="dwrap">
+      <div class="dh"><h2>${I('zap',26)} شگفت‌انگیزِ امروز</h2>
+        <div class="dtimer" aria-label="تا پایان امروز">${I('clock',17)} تا نیمه‌شب: <span class="dt-n" dir="ltr"><b id="dh">--</b>:<b id="dm">--</b>:<b id="ds">--</b></span></div>
+        <div class="rnav"><button class="harrow" data-a="rowprev" data-t="dealRow" aria-label="قبلی">${I('chevR')}</button><button class="harrow" data-a="rownext" data-t="dealRow" aria-label="بعدی">${I('chevL')}</button></div>
+      </div>
+      <div class="hrow" id="dealRow">${deals.map(p=>cardHTML(p,'pc-tall')).join('')||'<p style="opacity:.7">امروز تخفیفی نداریم؛ فردا سر بزن 🌷</p>'}</div>
+      <div style="text-align:center;margin-top:6px"><a class="btn btn-o" href="#/deals" style="background:transparent;color:#fff;border-color:#ffffff55">مشاهده‌ی همه‌ی شگفت‌انگیزها ${I('chevL',15)}</a></div>
+    </div>
+  </section>
+  <!-- CATEGORY SHOWCASES -->
+  ${S.cats.map(c=>{const list=S.products.filter(p=>p.cat===c.id);if(!list.length)return '';const row='shw-'+c.id;
+    return `<section class="sec wrap" aria-label="${esc(c.name)}">
+      <div class="sec-h"><span style="display:flex;align-items:center;gap:14px">
+        <span class="cc" style="width:56px;height:56px;border-radius:50%;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;border:3px solid #fff;box-shadow:var(--sh2);background:var(--rose);position:relative">${c.img?`<img src="${esc(c.img)}" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover" onerror="this.remove()">`:`<span style="color:#fff;font-weight:900;font-size:20px">${esc(c.name[0])}</span>`}</span>
+        <h2>دسته‌بندی <i>${esc(c.name)}</i></h2></span>
+        <div style="display:flex;gap:8px;align-items:center"><div class="rnav"><button class="harrow" data-a="rowprev" data-t="${row}" aria-label="قبلی">${I('chevR')}</button><button class="harrow" data-a="rownext" data-t="${row}" aria-label="بعدی">${I('chevL')}</button></div>
+        <a class="btn btn-o btn-sm" href="#/cat/${c.id}">مشاهده‌ی همه</a></div></div>
+      <div class="hrow" id="${row}">${list.slice(0,10).map(p=>cardHTML(p)).join('')}</div>
+    </section>`}).join('')}
+  <!-- COLLECTIONS -->
+  <section class="sec wrap" id="collections" aria-label="کالکشن‌ها">
+    <div class="sec-h"><h2>کالکشن‌ها</h2><a class="sec-more" href="#/collections">همه‌ی کالکشن‌ها ${I('chevL',15)}</a></div>
+    <div class="hrow" id="colRow">${S.collections.map(col=>`<a class="colcard" href="#/collection/${col.id}"><span class="col-im">${col.cover?`<img src="${esc(col.cover)}" alt="${esc(col.name)}" loading="lazy" onerror="this.remove()">`:`<span class="fab" style="${fab({id:col.id})}"></span>`}</span><span class="col-ov"><b>${esc(col.name)}</b><i>${fa((col.items||[]).length)} محصول</i></span></a>`).join('')}</div>
+  </section>
+    `;
+  /* hero slider */
+  let hi=0;const go=i=>{hi=(i+slides.length)%slides.length;$$('.slide').forEach((s,k)=>s.classList.toggle('on',k===hi));$$('.hdot').forEach((s,k)=>s.classList.toggle('on',k===hi))};
+  if(!RM)heroT=setInterval(()=>go(hi+1),6000);
+  /* deals timer */
+  const tick=()=>{const now=new Date();const mid=new Date(now);mid.setHours(24,0,0,0);let s=Math.floor((mid-now)/1e3);
+    const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);s%=60;
+    const F=n=>fa(String(n).padStart(2,'0'));
+    const e1=$('#dh');if(!e1){clearInterval(dealT);return}
+    $('#dh').textContent=F(h);$('#dm').textContent=F(m);$('#ds').textContent=F(s)};
+  tick();dealT=setInterval(tick,1000);
+  bindRows(app);rowBtn(app);bindTilt(app);}
+/* ================= RENDER: CATEGORY / DEALS / SEARCH ================= */
+function listPage(title,icon,list,crumbExtra){
+  app.innerHTML=`<div class="wrap">
+  <nav class="crumb" aria-label="مسیر"><a href="#/">خانه</a>${I('chevL',13)} ${crumbExtra||''}</nav>
+  <div class="sec-h"><h2>${I(icon,26)} ${title}</h2></div>
+  ${toolbarHTML()}
+  <div class="pgrid" id="pgrid"></div></div>`;
+  document.title=title+' | بهار شاپ';
+  const paint=()=>{const r=applyFilter(list);$('#pgrid').innerHTML=r.length?r.map(p=>cardHTML(p)).join(''):`<div class="empty" style="grid-column:1/-1">${I('search',34)}<p>چیزی با این فیلترها پیدا نشد؛ فیلترها رو تغییر بده.</p></div>`;$('#tcount').textContent=fa(r.length)+' کالا'};
+  $('#tsort').addEventListener('change',e=>{T.sort=e.target.value;paint()});
+  paint();bindRows(app);bindTilt(app)}
+function renderCat(id){const c=CAT_BY(id);if(!c){app.innerHTML='<div class="wrap empty">دسته‌بندی پیدا نشد.</div>';return}
+  listPage(c.name,'tag',S.products.filter(p=>p.cat===id),`<a href="#/">دسته‌بندی‌ها</a> ${I('chevL',13)} ${esc(c.name)}`)}
+function renderDeals(){listPage('شگفت‌انگیزِ امروز','zap',S.products.filter(p=>p.am||offP(p)>0),'<span>شگفت‌انگیز</span>')}
+function renderCollections(){
+  app.innerHTML=`<div class="wrap">
+  <nav class="crumb" aria-label="مسیر"><a href="#/">خانه</a> ${I('chevL',13)} <span>کالکشن‌ها</span></nav>
+  <div class="sec-h"><h2>${I('gift',26)} کالکشن‌های بهار شاپ</h2></div>
+  ${S.collections.length?`<div class="pgrid">${S.collections.map(col=>{const cnt=(col.items||[]).filter(x=>P_BY(x)).length;
+    return `<article class="pc"><a class="pc-hit" href="#/collection/${col.id}" style="display:block"><div class="im">${col.cover?`<img src="${esc(col.cover)}" alt="${esc(col.name)}" onerror="this.remove()">`:`<div class="fab" style="${fab({id:col.id})}"></div>`}<span class="pc-ov"><span class="pc-t">${esc(col.name)}</span><span class="pc-m">${fa(cnt)} محصول</span></span></div></a></article>`}).join('')}</div>`:`<div class="empty">${I('gift',34)}<p>هنوز کالکشنی ساخته نشده.</p></div>`}
+  </div>`;
+  document.title='کالکشن‌ها | بهار شاپ';bindTilt(app)}
+function renderCollection(id){const col=S.collections.find(c=>c.id===id);
+  if(!col){app.innerHTML='<div class="wrap empty">کالکشن پیدا نشد.</div>';return}
+  const items=(col.items||[]).map(P_BY).filter(Boolean);
+  listPage('کالکشن: '+esc(col.name),'gift',items,`<a href="#/collections">کالکشن‌ها</a> ${I('chevL',13)} ${esc(col.name)}`)}
+function renderSearch(q){T.q=decodeURIComponent(q||'');const qq=T.q;
+  const list=S.products.filter(p=>p.name.includes(qq)||(CAT_BY(p.cat)||{name:''}).name.includes(qq)||(p.desc||'').includes(qq));
+  listPage('نتیجه‌ی جستجو: «'+esc(qq)+'»','search',list,'<span>جستجو</span>');
+  document.title='جستجوی '+qq+' | بهار شاپ'}
+/* ================= RENDER: PRODUCT ================= */
+let pdState={};
+function renderProduct(id){const p=P_BY(id);if(!p){app.innerHTML='<div class="wrap empty">محصول پیدا نشد.</div>';return}
+  p.views=(p.views||0)+1;save();
+  let rv=db.g('rv',[]).filter(x=>x!==id);rv.unshift(id);rv=rv.slice(0,10);db.s('rv',rv);
+  pdState={color:p.colors[0]?.[0]||'',size:p.sizes[0]||'',qty:1};
+  const off=offP(p),out=p.stock<=0,u=me();
+  const reviews=S.reviews.filter(r=>r.pid===id);
+  const related=S.products.filter(x=>x.cat===p.cat&&x.id!==p.id).slice(0,8);
+  app.innerHTML=`<div class="wrap">
+  <nav class="crumb"><a href="#/">خانه</a>${I('chevL',13)}<a href="#/cat/${p.cat}">${esc((CAT_BY(p.cat)||{}).name||'')}</a>${I('chevL',13)}<span>${esc(p.name)}</span></nav>
+  <div class="pd">
+    <div class="pd-v">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.name)}" onerror="this.remove()">`:`<div class="fab" style="${fab(p)}"></div>`}${off?`<span class="achip">${fa(off)}٪ تخفیف</span>`:''}</div>
+    <div>
+      <h1>${esc(p.name)}</h1>
+      <div class="stars" aria-label="امتیاز">${'★'.repeat(4)}${'☆'.repeat(1)} <span style="font-size:12px;color:var(--ink2)">(${fa(reviews.length)} نظر، ${fa(p.sold)} فروش)</span></div>
+      <div class="pd-price"><b>${money(p.price)}</b>${off?`<del>${money(p.old)}</del><span class="offb">${fa(off)}٪</span>`:''}</div>
+      <div class="flg">${p.mh?`<span>${I('truck',15)} ارسال از مشهد</span>`:''}${p.fa?`<span>${I('shirt',15)} تولیدی</span>`:''}${p.ip?`<span>${I('store',15)} خرید حضوری مشهد</span>`:''}${p.fs?`<span>${I('zap',15)} ارسال سریع</span>`:''}${p.ft?`<span>${I('star',15)} منتخب</span>`:''}</div>
+      <div class="opt-h">رنگ: <b id="pd-clr-lbl" style="color:var(--rose)">${esc(pdState.color)}</b></div>
+      <div class="dots">${p.colors.map(c=>`<button class="cdot ${pdState.color===c[0]?'on':''}" data-a="pd-color" data-v="${esc(c[0])}" title="${esc(c[0])}" style="background:${c[1]}" aria-label="رنگ ${esc(c[0])}"></button>`).join('')}</div>
+      <div class="opt-h">سایز</div>
+      <div class="sizechips">${p.sizes.map(s=>`<button class="sz ${pdState.size===s?'on':''}" data-a="pd-size" data-v="${esc(s)}">${esc(s)}</button>`).join('')}</div>
+      <div class="opt-h">تعداد</div>
+      <div class="pd-act" style="margin-top:0">
+        <span class="qty"><button data-a="qminus" aria-label="کم">${I('minus',16)}</button><b id="pdq">${fa(pdState.qty)}</b><button data-a="qplus" aria-label="زیاد">${I('plus',16)}</button></span>
+        ${out?`<button class="btn btn-o" data-a="restock-req" data-id="${p.id}">${I('bell',17)} خبرم کن وقتی موجود شد</button>`:`<button class="btn btn-p" data-a="addcart2" data-id="${p.id}">${I('cart',18)} افزودن به سبد خرید</button>`}
+        <button class="btn btn-o" data-a="fav" data-id="${p.id}" aria-label="علاقه‌مندی">${I('heart',17)}</button>
+      </div>
+      <p class="stockw ${out?'out':p.stock<=3?'low':''}">${out?'این کالا فعلاً ناموجوده 😔':p.stock<=3?`فقط ${fa(p.stock)} عدد مونده!`:`${fa(p.stock)} عدد موجود`}</p>
+      <p style="margin-top:14px;color:var(--ink2);font-size:14px">${esc(p.desc||'')}</p>
+      <p style="margin-top:8px;font-size:13px;color:var(--ink2)">جنس: <b style="color:var(--ink)">${esc(p.fabric||'—')}</b></p>
+    </div>
+  </div>
+  <div class="pd-tabs"><button class="pd-tab on" data-a="pdtab" data-t="desc">توضیحات</button><button class="pd-tab" data-a="pdtab" data-t="rvs">نظرات (${fa(reviews.length)})</button></div>
+  <div id="pd-desc" class="acard"><p style="color:var(--ink2)">${esc(p.desc||'این محصول از تولیدی بهار شاپ با پارچه‌ی درجه یک دوخته شده. برای اطلاع از جزئیات بیشتر با پشتیبانی آنلاین در تماس باش.')}</p></div>
+  <div id="pd-rvs" class="hide">
+    ${reviews.map(r=>`<div class="rv"><div class="rv-h"><b>${esc(r.name)}</b><span><span class="stars">${'★'.repeat(r.rating)}</span> <small style="color:var(--ink2)">${ago(r.ts)}</small></span></div><p style="font-size:13.5px;color:var(--ink2)">${esc(r.text)}</p>${r.reply?`<div class="rv-rep"><b>پاسخ بهار شاپ</b>${esc(r.reply)}</div>`:''}</div>`).join('')||'<div class="empty"><p>هنوز نظری ثبت نشده؛ اولین نفر باش 🌷</p></div>'}
+    <div class="acard"><b style="display:block;margin-bottom:8px">ثبت نظر</b>
+      <form id="fRev" novalidate>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <input class="inp" id="rv-name" placeholder="اسمت" value="${esc(u?.name||'')}">
+        <select class="inp" id="rv-rate"><option value="5">۵ ستاره</option><option value="4">۴ ستاره</option><option value="3">۳ ستاره</option><option value="2">۲ ستاره</option><option value="1">۱ ستاره</option></select>
+        </div>
+        <textarea class="inp" id="rv-text" style="margin-top:8px" placeholder="نظرت رو بنویس…"></textarea>
+        <div class="ferr" id="rv-err"></div>
+        <button class="btn btn-p btn-sm">ارسال نظر</button></form></div>
+  </div>
+  ${related.length?`<section class="sec"><div class="sec-h"><h2>پیشنهاد مشابه</h2></div><div class="hrow" id="relRow">${related.map(x=>cardHTML(x)).join('')}</div></section>`:''}
+  </div>`;
+  document.title=p.name+' | بهار شاپ';
+  $('#fRev').addEventListener('submit',e=>{e.preventDefault();const t=$('#rv-text').value.trim(),n=$('#rv-name').value.trim();
+    if(n.length<2||t.length<5){$('#rv-err').textContent='نام و متن نظر رو کامل بنویس.';return}
+    S.reviews.unshift({id:rid(),pid:p.id,name:n,rating:+$('#rv-rate').value,text:t,reply:'',ts:Date.now()});save();toast('نظرت ثبت شد؛ ممنون 🌷','ok');renderProduct(id)});
+  bindRows(app);bindTilt(app)}
+/* ================= RENDER: STATIC PAGES ================= */
+function renderPage(slug){
+  const pages={
+    about:{t:'درباره ما',i:'store',b:`<p>بهار شاپ یک فروشگاه آنلاین لباس زنانه‌ست که از دل مشهد و مستقیم از تولیدی، لباس‌های انتخاب‌شده رو به سراسر ایران می‌فرسته. ما باور داریم خرید لباس باید مثل بهار باشه: تازه، روشن و دلچسب.</p><div class="note">متن نهایی درباره‌ما به‌زودی این‌جا قرار می‌گیره.</div>`},
+    faq:{t:'سوالات متداول',i:'chat',b:FAQS.map(f=>`<div class="faq"><button class="faq-q" data-a="faq">${f[0]} ${I('chevD',17)}</button><div class="faq-a"><p>${f[1]}</p></div></div>`).join('')},
+    returns:{t:'شرایط مرجوعی محصول',i:'back',b:`<p>متن شرایط مرجوعی این‌جا قرار می‌گیره: مدت مهلت مرجوعی، شرایط سلامت کالا و نحوه‌ی بازگشت وجه.</p><div class="note">این متن هنوز نهایی نشده — به‌زودی تکمیل می‌شه.</div>`},
+    howto:{t:'نحوه ثبت سفارش و رویه ارسال',i:'truck',b:`<p>راهنمای گام‌به‌گام ثبت سفارش: انتخاب محصول، ثبت آدرس، روش پرداخت و رویه ارسال از مشهد.</p><div class="note">این متن هنوز نهایی نشده — به‌زودی تکمیل می‌شه.</div>`},
+    payment:{t:'شیوه پرداخت',i:'wallet',b:`<p>درگاه پرداخت آنلاین به‌زودی فعال می‌شه؛ فعلاً پرداخت از طریق هماهنگی تلفنی انجام می‌شه.</p><div class="note">این متن هنوز نهایی نشده — به‌زودی تکمیل می‌شه.</div>`},
+    partners:{t:'همکاری با فروشگاه',i:'users',b:`<p>اگه تولیدی لباس داری، برند داری یا توزیع‌کننده‌ای، دوست داریم باهات حرف بزنیم. شرایط همکاری:</p><ul><li>تولید اختصاصی با کیفیت تضمینی و قیمت رقابتی</li><li>ارسال منظم و بسته‌بندی استاندارد</li><li>تسویه‌ی شفاف و قرارداد کتبی</li><li>اولویت با تولیدی‌های داخل مشهد و خراسان</li></ul><p>برای شروع همکاری از طریق تلگرام پیام بده:</p><a class="btn btn-p" href="https://t.me/${esc(S.settings.tg)}" target="_blank" rel="noopener noreferrer">${I('send',17)} تلگرام: @${esc(S.settings.tg)}</a>`}};
+  const p=pages[slug]||pages.about;
+  app.innerHTML=`<div class="wrap"><div class="page"><h1>${I(p.i,26)} ${p.t}</h1><div class="sub">بهار شاپ · bahardress</div><div class="prose">${p.b}</div></div></div>`;
+  document.title=p.t+' | بهار شاپ'}
+/* ================= RENDER: ACCOUNT ================= */
+let acctTab='ov';
+function renderAccount(){const u=me();if(!u){openAuth('choose');app.innerHTML='<div class="wrap empty">برای دیدن حسابت وارد شو.</div>';return}
+  const orders=S.orders.filter(o=>o.uid===u.id).sort((a,b)=>b.ts-a.ts);
+  const cur=orders.filter(o=>['pending','processing','shipped'].includes(o.status));
+  const done=orders.filter(o=>o.status==='delivered');
+  const ret=orders.filter(o=>['returned','canceled'].includes(o.status));
+  const msgs=myNotifs();
+  const tabs=[['ov','نمای کلی','grid'],['cur','سفارش‌های جاری','clock'],['done','تحویل‌شده','check'],['ret','مرجوعی','back'],['addr','آدرس‌ها','pin'],['favs','علاقه‌مندی‌ها','heart'],['msgs','پیغام‌ها','bell'],['prof','پروفایل','user'],['sec','امنیت','shield']];
+  let body='';
+  if(acctTab==='ov'){body=`${!u.completed?`<div class="banner">${I('alert',18)} حساب ناقصه — کد ملی و تاریخ تولدت رو کامل کن تا ارسال بدون دردسر باشه. <button class="btn btn-p btn-sm" data-a="open-comp">تکمیل اطلاعات</button></div>`:''}
+    <div class="statgrid">
+      <div class="stat"><b>${fa(cur.length)}</b><span>سفارش جاری</span></div>
+      <div class="stat"><b>${fa(done.length)}</b><span>تحویل‌شده</span></div>
+      <div class="stat"><b>${fa(ret.length)}</b><span>مرجوع/لغو</span></div>
+      <div class="stat"><b>${fa(u.favs.length)}</b><span>علاقه‌مندی</span></div>
+      <div class="stat"><b>${fa(unreadN())}</b><span>پیغام جدید</span></div>
+    </div>
+    <h3 style="margin:22px 0 12px">آخرین وضعیت سفارش</h3>
+    ${cur[0]?orderCard(cur[0],u,true):'<div class="acard">فعلاً سفارشی نداری؛ <a class="a-link" href="#/">بزن بریم خرید 🌷</a></div>'}`;
+  } else if(acctTab==='cur'||acctTab==='done'||acctTab==='ret'){
+    const list=acctTab==='cur'?cur:acctTab==='done'?done:ret;
+    body=list.length?list.map(o=>orderCard(o,u,false)).join(''):`<div class="empty">${I('box',34)}<p>سفارشی این‌جا نیست.</p></div>`;
+  } else if(acctTab==='addr'){
+    body=`<button class="btn btn-p" data-a="addr-add" style="margin-bottom:14px">${I('plus',17)} افزودن آدرس جدید</button>
+    ${u.addresses.length?u.addresses.map(a=>`<div class="acard"><div class="acard-h"><b>${I('pin',16)} ${esc(a.title||'آدرس')}</b><span class="tr-act"><button class="ib" data-a="addr-edit" data-id="${a.id}" aria-label="ویرایش">${I('edit',15)}</button><button class="ib danger" data-a="addr-del" data-id="${a.id}" aria-label="حذف">${I('trash',15)}</button></span></div><p style="font-size:13px;color:var(--ink2)">${esc(a.city||'')} — ${esc(a.street||'')}${a.floor?'، طبقه '+fa(a.floor):''}${a.plaque?'، پلاک '+fa(a.plaque):''}${a.postal?' · کدپستی '+fa(a.postal):''}</p></div>`).join(''):`<div class="empty">${I('map',34)}<p>هنوز آدرسی ثبت نکردی.</p></div>`}`;
+  } else if(acctTab==='favs'){
+    const list=u.favs.map(P_BY).filter(Boolean);
+    body=list.length?`<div class="pgrid">${list.map(p=>cardHTML(p)).join('')}</div>`:`<div class="empty">${I('heart',34)}<p>لیست علاقه‌مندی‌هات خالیه؛ با ❤ روی کارت‌ها اضافه کن.</p></div>`;
+  } else if(acctTab==='msgs'){
+    body=msgs.length?msgs.map(n=>nfpRow(n)).join(''):`<div class="empty">${I('bell',34)}<p>هنوز پیغامی نداری 🕊</p></div>`;
+  } else if(acctTab==='prof'){
+    body=`<form id="fProf" class="acard" novalidate>
+      <label class="lbl" for="pf-name">نام و نام‌خانوادگی</label><input class="inp" id="pf-name" value="${esc(u.name)}">
+      <label class="lbl" for="pf-nid">کد ملی</label><input class="inp" id="pf-nid" inputmode="numeric" maxlength="10" value="${esc(u.nid)}">
+      <label class="lbl" for="pf-birth">تاریخ تولد</label><input class="inp" id="pf-birth" value="${esc(u.birth)}">
+      <label class="lbl" for="pf-mail">ایمیل (اختیاری — برای ارسال اطلاعات خرید)</label><input class="inp" id="pf-mail" type="email" value="${esc(u.email)}">
+      <label class="lbl">شماره موبایل (غیرقابل تغییر)</label><input class="inp" value="${fa(u.phone)}" disabled style="opacity:.7">
+      <div class="ferr" id="pf-err"></div><button class="btn btn-p">ذخیره تغییرات</button></form>`;
+  } else if(acctTab==='sec'){
+    body=`<div class="acard"><b>تغییر رمز عبور</b>
+      <form id="fPassC" novalidate>
+      <label class="lbl" for="sc-old">رمز فعلی</label><input class="inp" id="sc-old" type="password">
+      <label class="lbl" for="sc-new">رمز جدید (حداقل ۶ کاراکتر)</label><input class="inp" id="sc-new" type="password">
+      <div class="ferr" id="sc-err"></div><button class="btn btn-p btn-sm">ثبت رمز جدید</button></form></div>
+      <div class="acard" style="display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center"><b>خروج از حساب</b><button class="btn btn-o btn-sm" data-a="logout">${I('logout',16)} خروج</button></div>
+      <div class="acard" style="border-color:#F3C9C9"><b style="color:var(--red)">حذف حساب</b><p style="font-size:12.5px;color:var(--ink2);margin:4px 0 10px">همه‌ی اطلاعات حسابت پاک می‌شه؛ این کار برگشت‌پذیر نیست.</p><button class="btn btn-d btn-sm" data-a="acc-del">${I('trash',16)} حذف کامل حساب</button></div>`;
+  }
+  app.innerHTML=`<div class="wrap">
+  <div class="acct-h"><span class="avt">${esc((u.name||'ب')[0])}</span><div style="flex:1"><b>${esc(u.name)}</b><div style="font-size:12.5px;color:var(--ink2)">${fa(u.phone)} ${u.completed?'· <span style="color:var(--green)">✓ تکمیل‌شده</span>':'· <span style="color:var(--gold)">ناقص</span>'}</div></div>
+  <div style="display:flex;gap:8px"><a class="btn btn-o btn-sm" href="#/">${I('store',15)} فروشگاه</a><button class="btn btn-o btn-sm" data-a="logout">${I('logout',15)} خروج</button></div></div>
+  <div class="acct-tabs" role="tablist">${tabs.map(t=>`<button class="atab ${acctTab===t[0]?'on':''}" data-a="acct-tab" data-t="${t[0]}">${I(t[2],16)} ${t[1]}${t[0]==='msgs'&&unreadN()?` <span class="unb">${fa(unreadN())}</span>`:''}</button>`).join('')}</div>
+  <div id="acctBody">${body}</div></div>`;
+  document.title='حساب کاربری | بهار شاپ';
+  const fp=$('#fProf');if(fp)fp.addEventListener('submit',e=>{e.preventDefault();const nid=$('#pf-nid').value.trim();
+    if(nid&&!/^\d{10}$/.test(nid)){$('#pf-err').textContent='کد ملی باید ۱۰ رقم باشه.';return}
+    u.name=$('#pf-name').value.trim()||u.name;u.nid=nid;u.birth=$('#pf-birth').value.trim();u.email=$('#pf-mail').value.trim();u.completed=true;save();toast('ذخیره شد ✓','ok');renderAccount()});
+  const fc=$('#fPassC');if(fc)fc.addEventListener('submit',async e=>{e.preventDefault();
+    const ok=await verifyPass(u.phone,$('#sc-old').value);
+    if(!ok){$('#sc-err').textContent='رمز فعلی درست نیست.';return}
+    if($('#sc-new').value.length<6){$('#sc-err').textContent='رمز جدید حداقل ۶ کاراکتر باشه.';return}
+    u.pass=await hashP($('#sc-new').value,u.phone);save();toast('رمز عوض شد ✓','ok');fc.reset()});
+  if(acctTab==='msgs'){msgs.forEach(n=>{if(!n.reads.includes(u.id))n.reads.push(u.id)});save();badge()}}
+function orderCard(o,u,mini){const st=ST[o.status];
+  return `<div class="acard"><div class="acard-h"><b>سفارش ${fa(o.code)}</b><span class="stpill st-${o.status}">${I(st[1],13)} ${st[0]}</span></div>
+  <p style="font-size:12.5px;color:var(--ink2)">${dt(o.ts)} · ${fa(o.items.length)} قلم کالا · ${money(o.total)}${o.recip?' · گیرنده: '+esc(o.recip.name):''}</p>
+  ${mini?'':`<div class="tl">${TL.map(s=>`<span class="tl-s ${o.hist.some(h=>h.s===s)?(s===o.status||o.hist[o.hist.length-1].s===s?'on done':'on'):''}">${ST[s][0]}</span>`).join('')}</div>
+  <button class="a-link" data-a="order-det" data-id="${o.id}">جزئیات سفارش ${I('chevD',13)}</button>
+  <div class="odet" id="od-${o.id}">
+    ${o.items.map(i=>`<p>· ${esc(i.name)} — سایز ${esc(i.size)} / ${esc(i.color)} × ${fa(i.qty)}</p>`).join('')}
+    <p><b>آدرس:</b> ${esc(o.addr.city||'')}، ${esc(o.addr.street||'')}${o.addr.floor?'، طبقه '+fa(o.addr.floor):''}${o.addr.plaque?'، پلاک '+fa(o.addr.plaque):''} ${o.addr.postal?'(کدپستی '+fa(o.addr.postal)+')':''}</p>
+    <p><b>تلفن:</b> ${fa(o.phone)}${o.addr.hphone?' · منزل: '+fa(o.addr.hphone):''}</p>
+    ${o.recip?`<p><b>سفارش برای شخص دیگر:</b> ${esc(o.recip.name)} — ${fa(o.recip.phone)}</p>`:''}
+    <p><b>پرداخت:</b> ${esc(o.pay)}</p>
+    ${o.note?`<p><b>توضیح:</b> ${esc(o.note)}</p>`:''}
+  </div>`}
+  <div class="tr-act" style="margin-top:10px">
+    ${o.status==='pending'?`<button class="btn btn-d btn-sm" data-a="order-cancel" data-id="${o.id}">لغو سفارش</button>`:''}
+    <button class="btn btn-o btn-sm" data-a="reorder" data-id="${o.id}">${I('refresh',15)} سفارش مجدد</button>
+    ${o.status==='delivered'?`<button class="btn btn-o btn-sm" data-a="inv-view" data-id="${o.id}">${I('file',15)} فاکتور</button>
+    ${!o.returnReq?`<button class="btn btn-d btn-sm" data-a="ret-req" data-id="${o.id}">درخواست مرجوعی</button>`:'<span class="stpill st-returned">درخواست مرجوعی ثبت شد</span>'}`:''}
+  </div></div>`}
+/* ================= ADDRESS MODAL + MAP ================= */
+let map=null,marker=null,addrEditId=null,geoCache={};
+function initMap(){const box=$('#amap');
+  if(typeof L==='undefined'){toast('نقشه بارگذاری نشده؛ دستی وارد کن','bad');return}
+  if(map){setTimeout(()=>map.invalidateSize(),60);return}
+  map=L.map(box).setView([35.6892,51.389],11);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
+  map.on('click',e=>setMk(e.latlng))}
+function setMk(ll){if(typeof L==='undefined')return;
+  if(marker)marker.setLatLng(ll);else marker=L.marker(ll,{draggable:true}).addTo(map)}
+function flyCity(name){const c=CITIES.find(x=>x[0]===name);if(!c||!map)return;RM?map.setView([c[1],c[2]],12):map.flyTo([c[1],c[2]],12,{duration:1.8});setMk([c[1],c[2]])}
+function bindCityCombo(){const inp=$('#ad-city'),lst=$('#ad-cityL');
+  const paint=()=>{const v=inp.value.trim();const r=CITIES.filter(c=>!v||c[0].includes(v)).slice(0,8);
+    lst.innerHTML=r.length?r.map(c=>`<button type="button" class="combo-i" data-c="${esc(c[0])}">${esc(c[0])}</button>`).join(''):'<div class="combo-i">شهری پیدا نشد</div>';lst.hidden=false};
+  inp.addEventListener('focus',paint);inp.addEventListener('input',paint);
+  lst.addEventListener('mousedown',e=>{e.preventDefault();const b=e.target.closest('.combo-i');if(!b||!b.dataset.c)return;inp.value=b.dataset.c;lst.hidden=true;flyCity(b.dataset.c)});
+  inp.addEventListener('blur',()=>setTimeout(()=>lst.hidden=true,150))}
+async function geoSearch(){const q=$('#ad-q').value.trim();if(q.length<3){toast('آدرس دقیق‌تر بنویس');return}
+  const res=$('#geoRes');res.hidden=false;res.innerHTML='<div style="padding:10px">در حال جستجو…</div>';
+  try{const r=await fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=5&countrycodes=ir&accept-language=fa&q='+encodeURIComponent(q));const js=await r.json();
+    geoCache=js;res.innerHTML=js.length?js.map((x,i)=>`<button type="button" data-a="geo-pick" data-i="${i}">${I('pin',13)} ${esc(x.display_name)}</button>`).join(''):'<div style="padding:10px">نتیجه‌ای پیدا نشد؛ دقیق‌تر بنویس.</div>'}
+  catch(e){res.innerHTML='<div style="padding:10px">جستجو ممکن نشد؛ دستی وارد کن یا از روی نقشه انتخاب کن.</div>'}}
+function geoPick(i){const x=geoCache[i];if(!x)return;const ll=[+x.lat,+x.lon];
+  RM?map.setView(ll,16):map.flyTo(ll,16,{duration:1.6});setMk(ll);
+  $('#ad-street').value=x.display_name.split(',').slice(1,4).join('، ').trim();
+  const cityM=CITIES.find(c=>x.display_name.includes(c[0]));if(cityM)$('#ad-city').value=cityM[0];
+  $('#geoRes').hidden=true}
+async function mapConfirm(){if(!marker){toast('اول روی نقشه یک نقطه انتخاب کن','bad');return}
+  const ll=marker.getLatLng();
+  try{const r=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&accept-language=fa&lat=${ll.lat}&lon=${ll.lng}`);const js=await r.json();
+    const parts=(js.display_name||'').split(',').map(s=>s.trim());
+    if(!$('#ad-city').value){const cityM=CITIES.find(c=>js.display_name&&js.display_name.includes(c[0]));$('#ad-city').value=cityM?cityM[0]:(parts[parts.length-3]||'تهران')}
+    if(!$('#ad-street').value)$('#ad-street').value=parts.slice(0,3).join('، ');
+    toast('موقعیت تأیید شد؛ فقط طبقه و پلاک و بقیه رو وارد کن 🗺','ok')}
+  catch(e){toast('دریافت آدرس از نقشه ممکن نشد؛ دستی ادامه بده','bad')}}
+function openAddr(editId){const u=me();if(!u)return;addrEditId=editId||null;
+  ['ad-title','ad-city','ad-q','ad-street','ad-floor','ad-plaque','ad-unit','ad-postal','ad-hphone'].forEach(id=>$('#'+id).value='');
+  $('#ad-err').textContent='';$('#geoRes').hidden=true;
+  const old=editId?u.addresses.find(x=>x.id===editId):null;
+  if(old){$('#ad-title').value=old.title||'';$('#ad-city').value=old.city||'';$('#ad-street').value=old.street||'';$('#ad-floor').value=old.floor||'';$('#ad-plaque').value=old.plaque||'';$('#ad-unit').value=old.unit||'';$('#ad-postal').value=old.postal||'';$('#ad-hphone').value=old.hphone||''}
+  openM('#mAddr');setTimeout(()=>{initMap();
+    if(old&&old.lat)setMk([old.lat,old.lng]);else setMk([35.6892,51.389])},80)}
+function saveAddr(){const u=me();if(!u)return;
+  if(!$('#ad-title').value.trim()){$('#ad-err').textContent='عنوان آدرس رو بنویس (خانه، محل کار…).';return}
+  if(!$('#ad-city').value.trim()&&!$('#ad-street').value.trim()){$('#ad-err').textContent='شهر یا خیابان رو وارد کن (دستی یا از نقشه).';return}
+  const a={id:addrEditId||rid(),title:$('#ad-title').value.trim(),city:$('#ad-city').value.trim()||'تهران',street:$('#ad-street').value.trim(),floor:$('#ad-floor').value.trim(),plaque:$('#ad-plaque').value.trim(),unit:$('#ad-unit').value.trim(),postal:$('#ad-postal').value.trim(),hphone:$('#ad-hphone').value.trim()};
+  if(marker){const ll=marker.getLatLng();a.lat=ll.lat;a.lng=ll.lng}
+  if(addrEditId){const ix=u.addresses.findIndex(x=>x.id===addrEditId);if(ix>-1)u.addresses[ix]=a}else u.addresses.push(a);
+  save();closeM('#mAddr');toast('آدرس ذخیره شد 📍','ok');
+  if(location.hash.includes('checkout'))renderCheckout();else if(acctTab==='addr')renderAccount()}
+/* ================= CHECKOUT ================= */
+let coState={};
+function renderCheckout(){const u=me();if(!u){openAuth('choose');app.innerHTML='<div class="wrap empty">برای ثبت سفارش اول وارد حسابت شو.</div>';return}
+  if(!cart.length){app.innerHTML='<div class="wrap empty">'+I('cart',34)+'<p>سبدت خالیه.</p><a class="btn btn-p" href="#/">بریم خرید</a></div>';return}
+  if(!coState.pay)coState.pay='cod';
+  if(!coState.addr&&u.addresses[0])coState.addr=u.addresses[0].id;
+  const sub=cartTotal(),off=coState.promo?Math.round(sub*coState.promo.off/100):0,total=sub-off;
+  app.innerHTML=`<div class="wrap"><h2 style="margin:24px 0 16px">${I('wallet',24)} ثبت سفارش</h2>
+  <div class="co"><div>
+    <h3 style="margin-bottom:10px">۱) آدرس تحویل</h3>
+    ${u.addresses.length?u.addresses.map(a=>`<button type="button" class="radio-card ${coState.addr===a.id?'on':''}" data-a="addr-pick" data-id="${a.id}">${I('pin',18)}<span style="flex:1"><b>${esc(a.title||'آدرس')}</b><span>${esc(a.city)} — ${esc((a.street||'').slice(0,40))}</span></span></button>`).join(''):'<div class="banner">هنوز آدرسی نداری — اول آدرس اضافه کن.</div>'}
+    <button class="btn btn-o btn-sm" data-a="addr-add">${I('plus',15)} افزودن آدرس جدید (با نقشه)</button>
+    <h3 style="margin:22px 0 10px">۲) گیرنده</h3>
+    <button type="button" class="sw ${coState.recip?'on':''}" data-a="recip-toggle"><i></i> این سفارش برای شخص دیگه‌ست</button>
+    ${coState.recip?`<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px">
+    <input class="inp" id="co-rname" placeholder="نام گیرنده" value="${esc(coState.rname||'')}">
+    <input class="inp" id="co-rphone" inputmode="numeric" placeholder="شماره تماس گیرنده (۰۹…)" value="${esc(coState.rphone||'')}"></div>`:''}
+    <h3 style="margin:22px 0 10px">۳) روش پرداخت</h3>
+    <button type="button" class="radio-card ${coState.pay==='online'?'on':''}" data-a="pay-pick" data-v="online">${I('wallet',18)}<span style="flex:1"><b>پرداخت آنلاین</b><span>درگاه بانکی — به‌زودی فعال می‌شه (فعلاً دمو)</span></span></button>
+    <button type="button" class="radio-card ${coState.pay==='cod'?'on':''}" data-a="pay-pick" data-v="cod">${I('phone',18)}<span style="flex:1"><b>هماهنگی تلفنی / پرداخت در محل</b><span>پشتیبانی برای تأیید و پرداخت تماس می‌گیره</span></span></button>
+    <h3 style="margin:22px 0 10px">۴) کد تخفیف</h3>
+    <div style="display:flex;gap:8px"><input class="inp" id="co-promo" dir="ltr" value="${esc(coState.promo?.code||'')}"><button class="btn btn-o" data-a="promo-apply">اعمال</button></div>
+    <label class="lbl" for="co-note">توضیح سفارش (اختیاری)</label>
+    <textarea class="inp" id="co-note">${esc(coState.note||'')}</textarea>
+  </div>
+  <div class="acard" style="position:sticky;top:80px"><b style="display:block;margin-bottom:12px">خلاصه سفارش</b>
+    ${cart.map(c=>{const p=P_BY(c.pid);return p?`<div class="sumline"><span>${esc(p.name)} × ${fa(c.qty)}</span><span>${money(p.price*c.qty)}</span></div>`:''}).join('')}
+    <div class="sumline"><span>جمع کالاها</span><span>${money(sub)}</span></div>
+    ${off?`<div class="sumline" style="color:var(--green)"><span>تخفیف (${esc(coState.promo.code)})</span><span>−${money(off)}</span></div>`:''}
+    <div class="sumline"><span>هزینه ارسال</span><span>پس از هماهنگی</span></div>
+    <div class="sumline tot"><span>مبلغ نهایی</span><span>${money(total)}</span></div>
+    <div class="ferr" id="co-err"></div>
+    <button class="btn btn-p" style="width:100%;margin-top:12px" data-a="co-submit">${I('check',17)} ثبت نهایی سفارش</button>
+    <p style="font-size:11.5px;color:var(--ink2);margin-top:8px">این یک نسخه‌ی آزمایشیه؛ پرداخت واقعی بعد از وصل شدن درگاه فعال می‌شه.</p>
+  </div></div></div>`;
+  document.title='ثبت سفارش | بهار شاپ'}
+function submitOrder(){const u=me();
+  if(!coState.addr){$('#co-err').textContent='یک آدرس انتخاب کن یا اضافه کن.';return}
+  if(coState.recip){coState.rname=$('#co-rname')?.value.trim()||'';coState.rphone=normPhone($('#co-rphone')?.value||'');
+    if(coState.rname.length<3){$('#co-err').textContent='نام گیرنده رو بنویس.';return}
+    if(!validPhone(coState.rphone)){$('#co-err').textContent='شماره تماس گیرنده معتبر نیست.';return}}
+  const addr=u.addresses.find(a=>a.id===coState.addr);if(!addr){$('#co-err').textContent='آدرس معتبر نیست.';return}
+  const items=cart.map(c=>{const p=P_BY(c.pid);return{name:p.name,price:p.price,qty:c.qty,color:c.color,size:c.size,pid:p.id}});
+  const off=coState.promo?Math.round(cartTotal()*coState.promo.off/100):0;
+  const o={id:rid(),code:'BS'+Math.floor(100000+Math.random()*899999),uid:u.id,uname:u.name,phone:u.phone,items,
+    sub:cartTotal(),off,offCode:coState.promo?.code||'',total:cartTotal()-off,
+    pay:coState.pay==='online'?'پرداخت آنلاین (دمو)':'هماهنگی تلفنی',status:coState.pay==='online'?'processing':'pending',
+    addr,recip:coState.recip?{name:coState.rname,phone:coState.rphone}:null,note:$('#co-note')?.value.trim()||'',ts:Date.now(),
+    hist:[{s:'pending',ts:Date.now()}],invoice:null,returnReq:null};
+  if(o.status==='processing')o.hist.push({s:'processing',ts:Date.now()});
+  S.orders.unshift(o);save();
+  pushN('uid:'+u.id,{type:'order',title:'✅ سفارش '+fa(o.code)+' ثبت شد',body:'وضعیت فعلی: '+ST[o.status][0]+' — جزئیات در پروفایلت.'});
+  cart=[];saveCart();coState={};toast('سفارش با موفقیت ثبت شد 🎉','ok');acctTab='cur';location.hash='#/account'}
+/* ================= INVOICE ================= */
+let invTemp=null;
+function openInvAdmin(id){const o=S.orders.find(x=>x.id===id);if(!o)return;invTemp=null;
+  $('#invBody').innerHTML=`<div class="mh">${I('file',20)} بارگذاری فاکتور — سفارش ${fa(o.code)}</div>
+  <label class="lbl" for="inv-no">شماره فاکتور</label><input class="inp" id="inv-no" value="${esc(o.invoice?.no||'')}">
+  <label class="lbl" for="inv-url">لینک فاکتور (اختیاری)</label><input class="inp" id="inv-url" dir="ltr" value="${esc(o.invoice?.url||'')}">
+  <label class="lbl" for="inv-file">یا آپلود تصویر فاکتور (تا ۵۰۰KB)</label><input class="inp" id="inv-file" type="file" accept="image/*">
+  <div class="ferr" id="inv-err"></div>
+  <button class="btn btn-p" style="width:100%;margin-top:12px" data-a="inv-save" data-id="${id}">ذخیره فاکتور</button>`;
+  $('#inv-file').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;
+    if(f.size>500*1024){$('#inv-err').textContent='حجم فایل بیشتر از ۵۰۰ کیلوبایته.';return}
+    const r=new FileReader();r.onload=()=>{invTemp=r.result;toast('فایل آماده‌ست؛ ذخیره کن ✓','ok')};r.readAsDataURL(f)});
+  openM('#mInv')}
+function saveInvoice(id){const o=S.orders.find(x=>x.id===id);if(!o)return;
+  o.invoice={no:$('#inv-no').value.trim(),url:$('#inv-url').value.trim(),data:invTemp,ts:Date.now()};save();
+  pushN('uid:'+o.uid,{type:'order',title:'🧾 فاکتور سفارش '+fa(o.code)+' آماده شد',body:'فاکتور آنلاینت در بخش «تحویل‌شده» قابل مشاهده‌ست.'});
+  closeM('#mInv');toast('فاکتور ذخیره و برای مشتری ارسال شد ✓','ok');renderAdmin()}
+function viewInvoice(id){const o=S.orders.find(x=>x.id===id);if(!o?.invoice){toast('فاکتوری برای این سفارش نیست','bad');return}
+  const inv=o.invoice;
+  $('#invBody').innerHTML=`<div class="mh">${I('file',20)} فاکتور سفارش ${fa(o.code)}</div>
+  ${inv.no?`<p style="margin:8px 0">شماره فاکتور: <b dir="ltr">${esc(inv.no)}</b></p>`:''}
+  <p style="font-size:12.5px;color:var(--ink2);margin-bottom:10px">${dt(inv.ts)}</p>
+  ${inv.data?`<img src="${inv.data}" alt="فاکتور" style="border-radius:var(--r-md);border:1px solid var(--line)">`:''}
+  ${inv.url?`<a class="btn btn-o" style="margin-top:10px" href="${esc(inv.url)}" target="_blank" rel="noopener noreferrer">${I('eye',15)} مشاهده فاکتور</a>`:''}
+  ${!inv.data&&!inv.url?'<div class="empty"><p>فاکتور متنی است: شماره '+esc(inv.no||'—')+'</p></div>':''}`;
+  openM('#mInv')}
+/* ================= SUPPORT ================= */
+function renderSupport(){const ph=db.g('mychat',null);const box=$('#schatB'),foot=$('#schatF');
+  if(!ph){box.innerHTML='<p style="font-size:13px;color:var(--ink2);margin-bottom:8px">برای گفت‌وگو با پشتیبانی، شماره موبایلت رو وارد کن (لازمه؛ ثبت‌نام نمی‌خواد):</p>';
+    foot.innerHTML=`<input class="inp" id="sup-ph" inputmode="numeric" placeholder="۰۹…"><button class="btn btn-p btn-sm" data-a="sup-start">${I('check',15)}</button>`;return}
+  const chat=S.chats.find(c=>c.phone===ph);
+  box.innerHTML=chat?chat.msgs.map(m=>`<div class="chat-m ${m.from==='user'?'u':'a'}">${esc(m.text)}<span class="chat-t">${dt(m.ts)}</span></div>`).join(''):'';
+  foot.innerHTML=`<input class="inp" id="sup-txt" placeholder="پیامت رو بنویس…"><button class="btn btn-p btn-sm" data-a="sup-send">${I('send',15)}</button>`;
+  box.scrollTop=1e6;
+  const st=$('#sup-txt');if(st)st.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();supSend()}})}
+function supStart(){const ph=normPhone($('#sup-ph').value);if(!validPhone(ph)){toast('شماره موبایل معتبر نیست (۰۹…)','bad');return}
+  db.s('mychat',ph);if(!S.chats.find(c=>c.phone===ph)){S.chats.push({id:rid(),phone:ph,msgs:[],unread:0});save()}
+  renderSupport();toast('وصل شدی؛ پیامت رو بنویس 🌷','ok')}
+function supSend(){const ph=db.g('mychat',null),t=$('#sup-txt').value.trim();if(!ph||!t)return;
+  let c=S.chats.find(x=>x.phone===ph);if(!c){c={id:rid(),phone:ph,msgs:[],unread:0};S.chats.push(c)}
+  c.msgs.push({from:'user',text:t,ts:Date.now()});c.unread=(c.unread||0)+1;save();renderSupport();
+  toast('پیامت رسید؛ پشتیبانی به‌زودی جواب می‌ده 🌷','ok')}
+/* ================= ADMIN ================= */
+let admTab='ov',admOrderFilter='all',admChat=null,admLoyal=false,proEditId=null,catEditId=null;
+function renderAdmin(){const ad=adminU();
+  if(!ad){app.innerHTML=`<div class="wrap" style="max-width:440px;margin:40px auto"><div class="acard">
+    <div class="mh">${I('shield',22)} راه‌اندازی پنل مدیریت</div><p class="ms">اولین بار هست؛ یک حساب مدیر بساز.</p>
+    <form id="fAdmInit" novalidate>
+    <label class="lbl" for="ai-name">نام مدیر</label><input class="inp" id="ai-name">
+    <label class="lbl" for="ai-phone">شماره موبایل</label><input class="inp" id="ai-phone" inputmode="numeric">
+    <label class="lbl" for="ai-pass">رمز عبور (حداقل ۶ کاراکتر)</label><input class="inp" id="ai-pass" type="password">
+    <div class="ferr" id="ai-err"></div><button class="btn btn-p" style="width:100%">ساخت پنل مدیریت</button></form></div></div>`;
+    $('#fAdmInit').addEventListener('submit',async e=>{e.preventDefault();
+      const ph=normPhone($('#ai-phone').value);
+      if($('#ai-name').value.trim().length<2){$('#ai-err').textContent='نام رو بنویس.';return}
+      if(!validPhone(ph)){$('#ai-err').textContent='شماره موبایل معتبر نیست.';return}
+      if($('#ai-pass').value.length<6){$('#ai-err').textContent='رمز حداقل ۶ کاراکتر باشه.';return}
+      const u={id:rid(),phone:ph,name:$('#ai-name').value.trim(),pass:await hashP($('#ai-pass').value,ph),nid:'',birth:'',email:'',role:'admin',completed:true,addresses:[],favs:[],ts:Date.now()};
+      S.users.push(u);save();setSess(u);toast('پنل مدیریت ساخته شد 🦊','ok');renderAdmin()});return}
+  if(!me()||me().role!=='admin'){app.innerHTML=`<div class="wrap" style="max-width:440px;margin:40px auto"><div class="acard">
+    <div class="mh">${I('shield',22)} ورود مدیر</div>
+    <form id="fAdmLogin" novalidate>
+    <label class="lbl" for="al-phone">شماره موبایل</label><input class="inp" id="al-phone" inputmode="numeric">
+    <label class="lbl" for="al-pass">رمز عبور</label><input class="inp" id="al-pass" type="password">
+    <div class="ferr" id="al-err"></div><button class="btn btn-p" style="width:100%">ورود به پنل</button></form></div></div>`;
+    $('#fAdmLogin').addEventListener('submit',async e=>{e.preventDefault();
+      const u=await verifyPass(normPhone($('#al-phone').value),$('#al-pass').value);
+      if(!u||u.role!=='admin'){$('#al-err').textContent='اطلاعات مدیر درست نیست.';return}
+      setSess(u);renderAdmin()});return}
+  const tabs=[['ov','نمای کلی','grid'],['products','محصولات','shirt'],['cats','دسته‌بندی‌ها','tag'],['orders','سفارش‌ها','box'],['reviews','نظرها','star'],['chats','گفت‌وگو با مشتری','chat'],['restock','خبرم‌کن‌ها','bell'],['users','مشتریان','users'],['msgs','ارسال پیغام','mega'],['settings','تنظیمات','gear']];
+  let body='';const postR=[];
+  if(admTab==='ov'){const pend=S.orders.filter(o=>o.status==='pending').length;
+    body=`<div class="statgrid">
+      <div class="stat"><b>${fa(pend)}</b><span>سفارش در انتظار</span></div>
+      <div class="stat"><b>${fa(S.products.length)}</b><span>محصول</span></div>
+      <div class="stat"><b>${fa(S.users.filter(u=>u.role!=='admin').length)}</b><span>مشتری</span></div>
+      <div class="stat"><b>${fa(S.chats.reduce((t,c)=>t+(c.unread||0),0))}</b><span>پیغام خوانده‌نشده</span></div>
+      <div class="stat"><b>${fa(S.restock.filter(r=>!r.done).length)}</b><span>درخواست موجودی</span></div></div>
+      <h3 style="margin:22px 0 10px">آخرین سفارش‌ها</h3>
+      ${S.orders.slice(0,5).map(o=>`<div class="tr"><b class="grow">${fa(o.code)} — ${esc(o.uname||'')}</b><span>${money(o.total)}</span><span class="stpill st-${o.status}">${ST[o.status][0]}</span></div>`).join('')||'<div class="acard">هنوز سفارشی ثبت نشده.</div>'}`;
+  } else if(admTab==='products'){
+    body=`<button class="btn btn-p btn-sm" data-a="pro-add" style="margin-bottom:12px">${I('plus',16)} محصول جدید</button>
+    <div class="tbl">${S.products.map(p=>`<div class="tr">
+      ${p.img?`<img src="${esc(p.img)}" alt="" onerror="this.remove()">`:`<span class="tr-fab fab" style="${fab(p)}"></span>`}
+      <b class="grow">${esc(p.name)}</b><span>${money(p.price)}</span>
+      <span class="stpill ${p.stock<=0?'st-returned':'st-delivered'}">${p.stock<=0?'ناموجود':fa(p.stock)+' عدد'}</span>
+      <span class="tr-act">
+      <button class="ib" data-a="pro-stock" data-id="${p.id}" title="موجودی +۱">${I('plus',14)}</button>
+      <button class="ib" data-a="pro-edit" data-id="${p.id}" title="ویرایش">${I('edit',14)}</button>
+      <button class="ib danger" data-a="pro-del" data-id="${p.id}" title="حذف">${I('trash',14)}</button></span></div>`).join('')}</div>`;
+  } else if(admTab==='cats'){
+    body=`<button class="btn btn-p btn-sm" data-a="cat-add" style="margin-bottom:12px">${I('plus',16)} دسته‌بندی جدید</button>
+    <div class="tbl">${S.cats.map(c=>`<div class="tr"><b class="grow">${esc(c.name)}</b><span style="font-size:12px;color:var(--ink2)">${fa(S.products.filter(p=>p.cat===c.id).length)} محصول</span>
+    <span class="tr-act"><button class="ib" data-a="cat-edit" data-id="${c.id}">${I('edit',14)}</button><button class="ib danger" data-a="cat-del" data-id="${c.id}">${I('trash',14)}</button></span></div>`).join('')}</div>
+    <p style="font-size:12.5px;color:var(--ink2)">عکس دایره‌ی هر دسته در صفحه اصلی و صفحه دسته از همین‌جا تنظیم می‌شه.</p>`;
+  } else if(admTab==='orders'){
+    const fl=[['all','همه'],['pending','در انتظار'],['processing','در حال پردازش'],['shipped','ارسال‌شده'],['delivered','تحویل‌شده'],['returned','مرجوع'],['canceled','لغو']];
+    const list=S.orders.filter(o=>admOrderFilter==='all'||o.status===admOrderFilter);
+    body=`<div class="msgchips">${fl.map(f=>`<button class="chip ${admOrderFilter===f[0]?'on':''}" data-a="adm-of" data-v="${f[0]}">${f[1]}</button>`).join('')}</div>
+    ${list.map(o=>orderAdmin(o)).join('')||'<div class="acard">سفارشی در این وضعیت نیست.</div>'}`;
+  } else if(admTab==='reviews'){
+    body=`<div class="tbl">${S.reviews.map(r=>{const p=P_BY(r.pid);return `<div class="tr" style="align-items:flex-start;flex-direction:column">
+    <div class="tr" style="width:100%;padding:0;border:none"><b class="grow">${I('star',14)} ${esc(p?.name||'—')} <span style="color:var(--gold)">${'★'.repeat(r.rating)}</span></b><span class="stpill st-delivered">${esc(r.name)} · ${ago(r.ts)}</span></div>
+    <p style="font-size:13px;color:var(--ink2);width:100%">${esc(r.text)}</p>
+    <div style="display:flex;gap:8px;width:100%;align-items:flex-start">
+    <input class="inp" id="rep-${r.id}" placeholder="${r.reply?'پاسخ ثبت‌شده: '+esc(r.reply):'پاسخ این نظر…'}" value="${esc(r.reply||'')}" style="flex:1;min-height:44px">
+    <button class="btn btn-p btn-sm" data-a="rev-reply" data-id="${r.id}">${I('send',14)}</button>
+    <button class="ib danger" data-a="rev-del" data-id="${r.id}">${I('trash',14)}</button></div></div>`}).join('')}</div>`;
+  } else if(admTab==='chats'){
+    const cur=admChat||S.chats[0]?.id;
+    body=`<div class="inbox"><div class="inb-l">${S.chats.map(c=>`<div class="inb-i ${c.id===cur?'on':''}" data-a="chat-open" data-id="${c.id}"><b>${fa(c.phone)} ${c.unread?`<span class="unb">${fa(c.unread)}</span>`:''}</b><span>${esc(c.msgs[c.msgs.length-1]?.text||'—')}</span></div>`).join('')||'<div style="padding:14px;font-size:13px;color:var(--ink2)">هنوز گفت‌وگویی نیست.</div>'}</div>
+    <div style="display:flex;flex-direction:column;max-height:520px">
+    <div id="admThread" style="flex:1;overflow:auto;padding:16px">${cur?chatThread(cur):''}</div>
+    <div style="display:flex;gap:8px;padding:12px;border-top:1px solid var(--sf2)"><input class="inp" id="adm-chat-inp" placeholder="پاسخ پشتیبانی…" style="min-height:44px"><button class="btn btn-p btn-sm" data-a="adm-chat-send" data-id="${cur||''}">${I('send',15)}</button></div>
+    </div></div>`;
+  } else if(admTab==='restock'){
+    body=`<div class="tbl">${S.restock.map(r=>{const p=P_BY(r.pid);return `<div class="tr"><b class="grow">${I('bell',15)} ${esc(p?.name||'—')}</b><span>${fa(r.phone)}</span><span style="font-size:12px;color:var(--ink2)">${ago(r.ts)}</span>
+    ${r.done?'<span class="stpill st-delivered">اطلاع‌رسانی شد ✓</span>':`<button class="btn btn-g btn-sm" data-a="rest-ok" data-id="${r.id}">${I('check',14)} موجود شد — اطلاع‌رسانی</button>`}</div>`}).join('')||'<div class="acard">درخواستی ثبت نشده.</div>'}</div>`;
+  } else if(admTab==='users'){
+    const loyal=admLoyal;const list=S.users.filter(u=>u.role!=='admin').filter(u=>!loyal||userOrders(u).length>=2);
+    body=`<div class="msgchips"><button class="chip ${!loyal?'on':''}" data-a="adm-loyal" data-v="0">همه (${fa(S.users.filter(u=>u.role!=='admin').length)})</button>
+    <button class="chip ${loyal?'on':''}" data-a="adm-loyal" data-v="1">${I('gift',14)} مشتریان ثابت (${fa(S.users.filter(u=>u.role!=='admin'&&userOrders(u).length>=2).length)})</button>
+    ${loyal&&list.length?`<button class="btn btn-p btn-sm" data-a="loyal-blast">${I('mega',15)} کد تخفیف به همه ثابت‌ها</button>`:''}</div>
+    <div class="tbl">${list.map(u=>`<div class="tr"><b class="grow">${esc(u.name)} <span style="font-weight:400;color:var(--ink2);font-size:12px">${fa(u.phone)}</span></b>
+    <span>${fa(userOrders(u).length)} سفارش</span><span style="font-size:12px;color:var(--ink2)">${userOrders(u).length>=2?'⭐ ثابت':''}</span>
+    <span class="tr-act"><button class="btn btn-o btn-sm" data-a="user-det" data-id="${u.id}">${I('eye',14)} نمایش اطلاعات فرد</button>
+    <button class="btn btn-p btn-sm" data-a="user-disc-open" data-id="${u.id}">${I('gift',14)} کد تخفیف</button></span></div>`).join('')||'<div class="acard">مشتری‌ای نیست.</div>'}</div>
+    <p style="font-size:12px;color:var(--ink2)">به دلایل امنیتی رمز عبور هیچ‌وقت در پنل نمایش داده نمی‌شود.</p>`;
+  } else if(admTab==='msgs'){
+    body=`<div class="acard"><b>ارسال پیغام به مشتری‌ها (زنگوله‌ی سایت)</b>
+    <form id="fMsg" novalidate>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+    <div><label class="lbl">نوع پیغام</label><select class="inp" id="fm-type"><option value="discount">کد تخفیف 🎁</option><option value="restock">موجودشدن کالا 📦</option><option value="broadcast">اطلاعیه 📢</option></select></div>
+    <div><label class="lbl">گیرنده</label><select class="inp" id="fm-target"><option value="all">همه‌ی مشتری‌ها</option><option value="phone">شماره‌ی مشخص</option></select></div></div>
+    <input class="inp" id="fm-phone" placeholder="شماره موبایل (اگر گیرنده‌ی مشخص)" style="margin-top:10px;display:none">
+    <label class="lbl" for="fm-title">عنوان</label><input class="inp" id="fm-title">
+    <label class="lbl" for="fm-body">متن</label><textarea class="inp" id="fm-body" placeholder="متن پیغام…"></textarea>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+    <div><label class="lbl" for="fm-code">کد تخفیف (اختیاری)</label><input class="inp" id="fm-code" dir="ltr"></div>
+    <div><label class="lbl" for="fm-off">درصد (اختیاری)</label><input class="inp" id="fm-off" inputmode="numeric"></div></div>
+    <div class="ferr" id="fm-err"></div><button class="btn btn-p" style="width:100%;margin-top:10px">${I('send',16)} ارسال پیغام</button></form></div>
+    <h3 style="margin:16px 0 10px">پیغام‌های ارسال‌شده</h3>
+    <div class="tbl">${S.notifs.map(n=>`<div class="tr"><b class="grow">${esc(n.title)}</b><span style="font-size:11.5px;color:var(--ink2)">${n.target==='all'?'همه':fa(String(n.target).replace('phone:','').replace('uid:',''))}</span><span style="font-size:12px;color:var(--ink2)">${ago(n.ts)}</span><button class="ib danger" data-a="msg-del" data-id="${n.id}">${I('trash',13)}</button></div>`).join('')}</div>`;
+    postR.push(()=>{
+      const tSel=$('#fm-target'),tPh=$('#fm-phone');
+      if(tSel&&tPh){tPh.style.display=tSel.value==='phone'?'block':'none';
+        tSel.addEventListener('change',()=>{tPh.style.display=tSel.value==='phone'?'block':'none'})}
+      const fm=$('#fMsg');if(fm)fm.addEventListener('submit',e=>{e.preventDefault();
+        const title=$('#fm-title').value.trim(),bodyM=$('#fm-body').value.trim();
+        if(title.length<3){$('#fm-err').textContent='عنوان رو بنویس.';return}
+        const type=$('#fm-type').value,code=$('#fm-code').value.trim().toUpperCase(),off=+$('#fm-off').value||0;
+        let targets=[];
+        if(tSel.value==='phone'){const ph=normPhone(tPh.value);if(!validPhone(ph)){$('#fm-err').textContent='شماره گیرنده معتبر نیست.';return}
+          const uu=S.users.find(x=>x.phone===ph);targets=[uu?'uid:'+uu.id:'phone:'+ph]}
+        else targets=['all'];
+        targets.forEach(t=>pushN(t,{type,title,body:bodyM,code:code||null,off:off||null}));
+        if(code)S.codes.push({code,off:off||10,ts:Date.now()});
+        save();$('#fm-err').textContent='';toast('پیغام ارسال شد 🔔','ok');renderAdmin()})});
+  } else if(admTab==='settings'){
+    body=`<div class="acard"><form id="fSet" novalidate>
+    <label class="lbl" for="st-tel">تلفن پشتیبانی</label><input class="inp" id="st-tel" value="${esc(S.settings.tel)}">
+    <label class="lbl" for="st-tg">آیدی تلگرام (بدون @)</label><input class="inp" id="st-tg" dir="ltr" value="${esc(S.settings.tg)}">
+    <label class="lbl" for="st-insta">اینستاگرام (بدون @)</label><input class="inp" id="st-insta" dir="ltr" value="${esc(S.settings.insta)}">
+    <label class="lbl" for="st-hours">ساعت کاری</label><input class="inp" id="st-hours" value="${esc(S.settings.hours)}">
+    <button class="btn btn-p btn-sm" style="margin-top:12px">ذخیره تنظیمات</button></form></div>
+    <div class="acard"><b>پشتیبان‌گیری</b><div class="tr-act" style="margin-top:10px"><button class="btn btn-o btn-sm" data-a="exp-json">${I('file',15)} خروجی JSON</button><button class="btn btn-o btn-sm" data-a="exp-copy">${I('copy',15)} کپی داده‌ها</button></div></div>
+    <div class="acard" style="border-color:#F3C9C9"><b style="color:var(--red)">خطر!</b><p style="font-size:12.5px;color:var(--ink2)">پاک‌سازی کامل دیتاهای دمو (محصولات، سفارش‌ها، کاربران…)</p><button class="btn btn-d btn-sm" data-a="reset-all">${I('trash',15)} پاک‌سازی کامل</button></div>`;
+    postR.push(()=>{const fs=$('#fSet');if(fs)fs.addEventListener('submit',e=>{e.preventDefault();
+      S.settings={tel:$('#st-tel').value,tg:$('#st-tg').value,insta:$('#st-insta').value,hours:$('#st-hours').value};save();toast('ذخیره شد ✓','ok');renderFooter()})});
+  }
+  app.innerHTML=`<div class="wrap">
+  <div class="acct-h"><span class="avt" style="background:var(--ink);color:#fff">${I('shield',24)}</span><div style="flex:1"><b>پنل مدیریت بهار شاپ</b><div style="font-size:12.5px;color:var(--ink2)">خوش اومدی ${esc(me().name)}</div></div>
+  <button class="btn btn-o btn-sm" data-a="adm-exit">${I('store',15)} دیدن سایت</button></div>
+  <div class="adm-tabs" role="tablist">${tabs.map(t=>`<button class="atb ${admTab===t[0]?'on':''}" data-a="adm-tab" data-t="${t[0]}">${I(t[2],16)} ${t[1]}</button>`).join('')}</div>
+  <div>${body}</div></div>`;
+  document.title='پنل مدیریت | بهار شاپ';
+  postR.forEach(f=>{try{f()}catch(err){}})}
+function userOrders(u){return S.orders.filter(o=>o.uid===u.id)}
+function orderAdmin(o){const st=ST[o.status];
+  return `<div class="acard"><div class="acard-h"><b>${fa(o.code)} — ${esc(o.uname||'')} <span style="font-weight:400;color:var(--ink2);font-size:12px">${fa(o.phone)}</span></b>
+  <span style="display:flex;gap:8px;align-items:center">${o.returnReq?'<span class="stpill st-returned">درخواست مرجوعی!</span>':''}<span class="stpill st-${o.status}">${I(st[1],13)} ${st[0]}</span>
+  <select class="sel" data-a="adm-st" data-id="${o.id}" style="min-height:38px" aria-label="تغییر وضعیت">${Object.keys(ST).map(k=>`<option value="${k}" ${o.status===k?'selected':''}>${ST[k][0]}</option>`).join('')}</select></span></div>
+  <p style="font-size:12.5px;color:var(--ink2)">${dt(o.ts)} · ${money(o.total)} · ${esc(o.pay)}${o.offCode?' · کد: '+esc(o.offCode):''}</p>
+  <button class="a-link" data-a="order-det" data-id="${o.id}">مشخصات کامل سفارش ${I('chevD',13)}</button>
+  <div class="odet" id="od-${o.id}">
+    <p><b>اقلام:</b></p>${o.items.map(i=>`<p style="margin-right:12px">· ${esc(i.name)} — سایز ${esc(i.size)} / ${esc(i.color)} × ${fa(i.qty)} = ${money(i.price*i.qty)}</p>`).join('')}
+    <p style="margin-top:8px"><b>خریدار:</b> ${esc(o.uname||'')} — ${fa(o.phone)}</p>
+    <p><b>آدرس:</b> ${esc(o.addr.title||'')} · ${esc(o.addr.city)}، ${esc(o.addr.street||'')}، طبقه ${esc(o.addr.floor||'—')}، پلاک ${esc(o.addr.plaque||'—')}${o.addr.unit?'، واحد '+fa(o.addr.unit):''}</p>
+    <p><b>کدپستی:</b> ${fa(o.addr.postal||'—')} · <b>تلفن منزل:</b> ${o.addr.hphone?fa(o.addr.hphone):'—'} · <b>موقعیت:</b> ${o.addr.lat?fa(o.addr.lat.toFixed(4))+', '+fa(o.addr.lng.toFixed(4)):'ثبت نشده'}</p>
+    ${o.recip?`<p><b>⚠ سفارش برای شخص دیگر:</b> ${esc(o.recip.name)} — ${fa(o.recip.phone)}</p>`:''}
+    ${o.note?`<p><b>توضیح مشتری:</b> ${esc(o.note)}</p>`:''}
+  </div>
+  <div class="tr-act" style="margin-top:10px">
+    ${o.returnReq?`<button class="btn btn-d btn-sm" data-a="ret-ok" data-id="${o.id}">${I('back',14)} تأیید مرجوعی</button>`:''}
+    ${o.status==='delivered'?`<button class="btn btn-o btn-sm" data-a="inv-open" data-id="${o.id}">${I('file',14)} ${o.invoice?'ویرایش فاکتور':'بارگذاری فاکتور'}</button>`:''}
+  </div></div>`}
+function chatThread(id){const c=S.chats.find(x=>x.id===id);if(!c)return'';c.unread=0;save();
+  return c.msgs.map(m=>`<div class="chat-m ${m.from==='user'?'u':'a'}">${esc(m.text)}<span class="chat-t">${m.from==='user'?'مشتری · ':''}${dt(m.ts)}</span></div>`).join('')||'<p style="color:var(--ink2);font-size:13px">اولین پیام مشتری رو صبر کن…</p>'}
+/* admin product modal */
+function openPro(id){proEditId=id||null;const p=id?P_BY(id):null;
+  $('#mPro-title').textContent=id?'ویرایش محصول':'محصول جدید';
+  $('#fp-name').value=p?.name||'';$('#fp-cat').innerHTML=S.cats.map(c=>`<option value="${c.id}" ${p?.cat===c.id?'selected':''}>${esc(c.name)}</option>`).join('');
+  $('#fp-stock').value=p?.stock??'';$('#fp-price').value=p?.price??'';$('#fp-old').value=p?.old||'';$('#fp-img').value=p?.img||'';$('#fp-fabric').value=p?.fabric||'';
+  $('#fp-colors').value=(p?.colors||[]).map(c=>c[0]+':'+c[1]).join(', ');$('#fp-sizes').value=(p?.sizes||[]).join(', ');$('#fp-desc').value=p?.desc||'';
+  $('#fp-mh').checked=!!p?.mh;$('#fp-fa').checked=!!p?.fa;$('#fp-ip').checked=!!p?.ip;$('#fp-fs').checked=!!p?.fs;$('#fp-am').checked=!!p?.am;$('#fp-ft').checked=!!p?.ft;
+  $('#fp-err').textContent='';openM('#mPro')}
+$('#fPro').addEventListener('submit',e=>{e.preventDefault();
+  const name=$('#fp-name').value.trim();if(name.length<3){$('#fp-err').textContent='نام محصول رو کامل بنویس.';return}
+  const price=+($('#fp-price').value.replace(/\D/g,''))||0,old=+($('#fp-old').value.replace(/\D/g,''))||0;
+  const colors=$('#fp-colors').value.split(',').map(s=>s.trim()).filter(Boolean).map(s=>{const[n,h]=s.split(':');return[n?.trim()||'رنگ',(h||'#C8A165').trim()]});
+  const szs=$('#fp-sizes').value.split(',').map(s=>s.trim()).filter(Boolean);
+  const data={name,cat:$('#fp-cat').value,price,old,stock:+($('#fp-stock').value.replace(/\D/g,''))||0,img:$('#fp-img').value.trim(),fabric:$('#fp-fabric').value.trim(),desc:$('#fp-desc').value.trim(),
+    colors:colors.length?colors:[['عسلی','#C8A165']],sizes:szs.length?szs:['فری‌سایز'],
+    mh:$('#fp-mh').checked?1:0,fa:$('#fp-fa').checked?1:0,ip:$('#fp-ip').checked?1:0,fs:$('#fp-fs').checked?1:0,am:$('#fp-am').checked?1:0,ft:$('#fp-ft').checked?1:0};
+  if(proEditId){const p=P_BY(proEditId);if(p)Object.assign(p,data)}else{S.products.unshift({id:'p'+Date.now().toString(36),sold:0,views:0,ts:Date.now(),...data})}
+  save();closeM('#mPro');toast('محصول ذخیره شد ✓','ok');renderAdmin()});
+function openCat(id){catEditId=id||null;const c=id?CAT_BY(id):null;$('#fc-name').value=c?.name||'';$('#fc-img').value=c?.img||'';$('#fc-err').textContent='';openM('#mCat')}
+function saveCat(){const name=$('#fc-name').value.trim();if(name.length<2){$('#fc-err').textContent='نام دسته رو بنویس.';return}
+  if(catEditId){const c=CAT_BY(catEditId);if(c){c.name=name;c.img=$('#fc-img').value.trim()}}
+  else S.cats.push({id:'c'+Date.now().toString(36),name,img:$('#fc-img').value.trim()});
+  save();closeM('#mCat');toast('دسته ذخیره شد ✓','ok');renderAdmin()}
+function openUserDet(id){const u=S.users.find(x=>x.id===id);if(!u)return;
+  const ords=userOrders(u),spent=ords.reduce((t,o)=>t+o.total,0);
+  $('#userBody').innerHTML=`<div class="mh">${I('user',20)} جزئیات حساب — ${esc(u.name)}</div>
+  <div class="acard" style="margin-top:10px">
+  <p><b>شماره موبایل:</b> ${fa(u.phone)}</p>
+  <p><b>کد ملی:</b> ${u.nid?fa(u.nid):'ثبت نشده'}</p>
+  <p><b>تاریخ تولد:</b> ${u.birth?fa(u.birth):'ثبت نشده'}</p>
+  <p><b>ایمیل:</b> ${u.email?esc(u.email):'—'}</p>
+  <p><b>عضویت:</b> ${dt(u.ts)} · <b>وضعیت:</b> ${u.completed?'تکمیل‌شده ✓':'ناقص'}</p>
+  <p><b>سفارش‌ها:</b> ${fa(ords.length)} · <b>مجموع خرید:</b> ${money(spent)} ${ords.length>=2?'· ⭐ مشتری ثابت':''}</p>
+  </div>
+  <h3 style="margin:12px 0 8px">آدرس‌ها (${fa(u.addresses.length)})</h3>
+  ${u.addresses.map(a=>`<div class="tr" style="border:1px solid var(--line);border-radius:var(--r-md);margin-bottom:8px"><span class="grow">${esc(a.title||'')} — ${esc(a.city)}، ${esc((a.street||'').slice(0,50))}</span></div>`).join('')||'<p style="font-size:13px;color:var(--ink2)">بدون آدرس.</p>'}
+  <div class="acard" style="margin-top:12px"><b>ارسال کد تخفیف اختصاصی</b>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px">
+  <input class="inp" id="ud-off" inputmode="numeric" placeholder="درصد">
+  <input class="inp" id="ud-code" dir="ltr" value="B${Math.floor(1000+Math.random()*8999)}"></div>
+  <div class="ferr" id="ud-err"></div>
+  <button class="btn btn-p btn-sm" style="margin-top:8px" data-a="user-disc-send" data-id="${u.id}">${I('send',15)} ساخت و ارسال کد</button></div>
+  <p style="font-size:11.5px;color:var(--ink2)">رمز عبور کاربر به‌صورت هش‌شده ذخیره می‌شه و هیچ‌وقت نمایش داده نمی‌شه.</p>`;
+  openM('#mUser')}
+function sendDiscount(uid){const u=S.users.find(x=>x.id===uid);if(!u)return;
+  const off=+($('#ud-off')?.value.replace(/\D/g,''))||0,code=($('#ud-code')?.value||'').trim().toUpperCase();
+  if(!off||off>90){$('#ud-err').textContent='درصد معتبر بین ۱ تا ۹۰ بزن.';return}
+  if(code.length<4){$('#ud-err').textContent='کد حداقل ۴ حرف باشه.';return}
+  S.codes.push({code,off,ts:Date.now()});save();
+  pushN('uid:'+uid,{type:'discount',title:'🎁 کد تخفیف اختصاصی برات',body:`${u.name} جان، کد تخفیف ${fa(off)}٪ ویژه‌ی تو فعاله.`,code,off});
+  closeM('#mUser');toast('کد ساخته و برای '+u.name+' ارسال شد ✓','ok');renderAdmin()}
+/* ================= FOOTER ================= */
+function renderFooter(){const st=S.settings;
+  $('#ft').innerHTML=`<div class="wrap ft-g">
+  <div><span class="flogo">بهار<b>شاپ</b></span>
+  <p style="margin-top:12px">فروشگاه آنلاین لباس زنانه از مشهد — تولید اختصاصی؛ ارسال از مشهد و ارسال از تولیدی.</p>
+  <div class="ft-soc">
+  <a href="https://instagram.com/${esc(st.insta)}" target="_blank" rel="noopener noreferrer" aria-label="اینستاگرام">${I('star',17)}</a>
+  <a href="https://t.me/${esc(st.tg)}" target="_blank" rel="noopener noreferrer" aria-label="تلگرام">${I('send',17)}</a>
+  <a href="#/page/partners" aria-label="همکاری">${I('users',17)}</a></div></div>
+  <div><h4>دسترسی سریع</h4><div class="ft-l">
+  <a href="#/page/about">${I('store',14)} درباره ما</a>
+  <a href="#/page/faq">${I('chat',14)} سوالات متداول</a>
+  <a href="#/page/returns">${I('back',14)} شرایط مرجوعی محصول</a>
+  <a href="#/page/howto">${I('truck',14)} نحوه ثبت سفارش و رویه ارسال</a>
+  <a href="#/page/payment">${I('wallet',14)} شیوه پرداخت</a>
+  <a href="#/page/partners">${I('users',14)} همکاری با فروشگاه</a>
+  <a href="#/account">${I('box',14)} پیگیری سفارش (پروفایل)</a></div></div>
+  <div><h4>تماس با ما</h4><div class="ft-l">
+  <a href="tel:${esc(st.tel)}">${I('phone',14)} ${esc(st.tel)}</a>
+  <span style="display:flex;gap:8px;align-items:center">${I('clock',14)} ${esc(st.hours)}</span>
+  <span style="display:flex;gap:8px;align-items:center">${I('pin',14)} مشهد، ایران</span></div></div></div>
+  <div class="ft-b">تمام حقوق این وب‌سایت نیز برای bahardress محفوظ است.</div>`}
+/* ================= ROUTER ================= */
+const app=$('#app');
+function setActiveNav(){const h=location.hash||'#/';
+  $$('.nvl').forEach(a=>a.classList.toggle('on',!!a.dataset.r&&h.startsWith('#'+a.dataset.r)&&a.dataset.r!=='/'));
+  if(h==='#/'||h==='')$$('.nvl')[0]?.classList.add('on')}
+function router(){closeDrawer();$('#bellp').hidden=true;
+  const h=(location.hash||'#/').replace(/^#/,'');
+  const[seg]=h.split('?');const parts=seg.split('/').filter(Boolean);
+  setActiveNav();renderFooter();
+  if(!parts.length){T={sort:'rel',chips:new Set(),showOut:T.showOut,q:''};renderHome();document.title='بهار شاپ | خرید آنلاین لباس زنانه — bahardress'}
+  else if(parts[0]==='cat'){T={sort:'rel',chips:new Set(),showOut:T.showOut,q:''};renderCat(parts[1])}
+  else if(parts[0]==='deals'){T={sort:'rel',chips:new Set(),showOut:T.showOut,q:''};renderDeals()}
+  else if(parts[0]==='search'){T={sort:'rel',chips:new Set(),showOut:T.showOut,q:''};renderSearch(parts[1])}
+  else if(parts[0]==='collections')renderCollections();
+  else if(parts[0]==='collection')renderCollection(parts[1]);
+  else if(parts[0]==='p')renderProduct(parts[1]);
+  else if(parts[0]==='page')renderPage(parts[1]);
+  else if(parts[0]==='account')renderAccount();
+  else if(parts[0]==='checkout'){if(!(coState.addr||coState.recip||coState.pay))coState={};renderCheckout()}
+  else if(parts[0]==='admin')renderAdmin();
+  else{renderHome()}
+  badge()}
+addEventListener('hashchange',router);
+/* drawer */
+function openDrawer(){renderCart();$('#cd').hidden=false;requestAnimationFrame(()=>$('#cd').classList.add('open'))}
+function closeDrawer(){$('#cd').classList.remove('open');setTimeout(()=>{if(!$('#cd').classList.contains('open'))$('#cd').hidden=true},350)}
+function renderCart(){
+  $('#clist').innerHTML=cart.length?cart.map((c,i)=>{const p=P_BY(c.pid);if(!p)return'';return `<div class="ci">
+  <span class="ci-th">${p.img?`<img src="${esc(p.img)}" alt="">`:`<div class="fab" style="${fab(p)}"></div>`}</span>
+  <span class="ci-b"><b>${esc(p.name)}</b>سایز ${esc(c.size)} · ${esc(c.color)}<br><b style="color:var(--rose)">${money(p.price*c.qty)}</b></span>
+  <span class="ci-r"><button class="ib ci-x" data-a="cart-del" data-i="${i}" aria-label="حذف">${I('trash',14)}</button>
+  <span class="qty" style="transform:scale(.85)"><button data-a="cart-minus" data-i="${i}" aria-label="کم">${I('minus',13)}</button><b>${fa(c.qty)}</b><button data-a="cart-plus" data-i="${i}" aria-label="زیاد">${I('plus',13)}</button></span></span></div>`}).join(''):
+  `<div class="empty">${I('cart',34)}<p>سبد خریدت خالیه 🥲</p><a class="btn btn-p btn-sm" href="#/" data-a="cart-close">بریم خرید</a></div>`;
+  $('#cfoot').innerHTML=cart.length?`<div class="sumline tot"><span>جمع</span><span>${money(cartTotal())}</span></div>
+  <button class="btn btn-p" style="width:100%;margin-top:10px" data-a="go-checkout">${I('wallet',17)} ادامه و ثبت سفارش</button>`:''}
+/* ================= ACTIONS (delegation) ================= */
+const A={
+  'mclose':(d,el)=>{const m=el.closest('.modal');if(m){m.hidden=true;document.body.style.overflow=''}},
+  'open-auth':()=>openAuth('choose'),'back-choose':()=>showAv('choose'),'auth-pass':()=>showAv('pass'),'auth-otp':()=>showAv('otp'),'auth-reg':()=>showAv('reg'),
+  'auth-forgot':()=>{$('#fg-step1').hidden=false;$('#fg-step2').hidden=true;$('#fg-step3').hidden=true;showAv('forgot')},
+  'otp-send':()=>{const ph=normPhone($('#ot-phone').value);if(!validPhone(ph)){$('#ot-err').textContent='شماره موبایل واردشده معتبر نیست.';return}
+    if(!S.users.find(u=>u.phone===ph)){$('#ot-err').textContent='با این شماره ثبت‌نام انجام نشده است؛ ابتدا ثبت‌نام کنید.';return}
+    const code=String(Math.floor(10000+Math.random()*90000));
+    otpCtx={phone:ph,ctx:'login',code};
+    $('#otp-sub').textContent='کد تأیید ۵ رقمی به شماره‌ی '+fa(ph)+' ارسال شد.';
+    $('#otpHint').textContent='کد نمایشی (دمو): '+fa(code);$('#otpHint').hidden=false;$('#otpOk').classList.remove('on');
+    $('#otp-step1').hidden=true;$('#otp-step2').hidden=false;
+    $$('#otpBoxes .otp-i').forEach(i=>{i.value='';i.classList.remove('fill')});startResend();$$('#otpBoxes .otp-i')[0].focus()},
+  'otp-resend':()=>{if(!otpCtx)return;otpCtx.code=String(Math.floor(10000+Math.random()*90000));
+    $('#otpHint').textContent='کد نمایشی (دمو): '+fa(otpCtx.code);toast('کد جدید ارسال شد','ok')},
+  'fg-send':()=>{const ph=normPhone($('#fg-phone').value);
+    if(!validPhone(ph)){$('#fg-err').textContent='شماره موبایل واردشده معتبر نیست.';return}
+    if(!S.users.find(u=>u.phone===ph)){$('#fg-err').textContent='کاربری با این شماره یافت نشد.';return}
+    otpCtx={phone:ph,ctx:'reset',code:String(Math.floor(10000+Math.random()*90000))};
+    $('#fgHint').textContent='کد نمایشی (دمو): '+fa(otpCtx.code);$('#fgHint').hidden=false;$('#fgOk').classList.remove('on');
+    $('#fg-step1').hidden=true;$('#fg-step2').hidden=false;$$('#fgBoxes .otp-i').forEach(i=>i.value='');$$('#fgBoxes .otp-i')[0].focus()},
+  'fg-save':async()=>{const pw=$('#fg-new').value;if(pw.length<6){$('#fg-err3').textContent='رمز عبور باید حداقل ۶ کاراکتر باشد.';return}
+    const u=S.users.find(x=>x.phone===otpCtx?.phone);if(!u)return;
+    u.pass=await hashP(pw,u.phone);save();
+    otpCtx=null;showAv('pass');toast('رمز جدید ثبت شد؛ وارد شو ✓','ok')},
+  'open-account':()=>openAcc(),'open-comp':()=>openComp(),
+  'open-cart':()=>openDrawer(),'cart-close':()=>closeDrawer(),
+  'open-bell':()=>{renderBell();$('#bellp').hidden=!$('#bellp').hidden},
+  'read-all':()=>{const u=me();if(u){myNotifs().forEach(n=>{if(!n.reads.includes(u.id))n.reads.push(u.id)});save();badge();renderBell()}},
+  'copy-code':d=>copyText(d.c),
+  'do-search':()=>{const v=$('#q').value.trim();if(v)location.hash='#/search/'+encodeURIComponent(v)},
+  'goto-cats':()=>{if(location.hash!=='#/'&&location.hash!=='')location.hash='#/';setTimeout(()=>$('#cats')?.scrollIntoView({behavior:RM?'auto':'smooth'}),120)},
+  'go-cat':d=>{location.hash='#/cat/'+d.id},
+  'addcart':d=>{const p=P_BY(d.id);if(p)addCart(d.id,p.colors[0]?.[0]||'—',p.sizes[0]||'—',1)},
+  'addcart2':d=>{addCart(d.id,pdState.color,pdState.size,pdState.qty);openDrawer()},
+  'fav':d=>{const u=me();if(!u){openAuth('choose');toast('برای ذخیره در علاقه‌مندی وارد شو ❤');return}
+    const i=u.favs.indexOf(d.id);i<0?u.favs.push(d.id):u.favs.splice(i,1);save();toast(i<0?'به علاقه‌مندی‌ها اضافه شد ❤':'از علاقه‌مندی‌ها حذف شد');if(location.hash.includes('account'))renderAccount()},
+  'restock-req':d=>{const u=me();let ph=u?.phone;
+    if(!ph){ph=prompt('شماره موبایلت رو بزن تا خبرت کنیم:');if(!ph)return;ph=normPhone(ph);if(!validPhone(ph)){toast('شماره معتبر نیست','bad');return}}
+    const pid=d.id||location.hash.split('/p/')[1];
+    if(S.restock.some(r=>r.pid===pid&&r.phone===ph&&!r.done)){toast('قبلاً ثبت کردی؛ به‌محض موجود شدن خبرت می‌کنیم 🌷','ok');return}
+    S.restock.push({id:rid(),pid,phone:ph,ts:Date.now(),done:false});save();toast('ثبت شد! به‌محض موجود شدن خبرت می‌کنیم 🔔','ok')},
+  'tchip':d=>{T.chips.has(d.k)?T.chips.delete(d.k):T.chips.add(d.k);rerenderList()},
+  'toggle-out':()=>{T.showOut=!T.showOut;rerenderList()},
+  'pd-color':d=>{pdState.color=d.v;$$('.cdot').forEach(b=>b.classList.toggle('on',b.dataset.v===d.v));const l=$('#pd-clr-lbl');if(l)l.textContent=d.v},
+  'pd-size':d=>{pdState.size=d.v;$$('.sz').forEach(b=>b.classList.toggle('on',b.dataset.v===d.v))},
+  'qminus':()=>{pdState.qty=Math.max(1,pdState.qty-1);const q=$('#pdq');if(q)q.textContent=fa(pdState.qty)},
+  'qplus':()=>{const p=P_BY(location.hash.split('/p/')[1]||'');const max=p&&p.stock>0?Math.min(9,p.stock):9;
+    pdState.qty=Math.min(max,pdState.qty+1);const q=$('#pdq');if(q)q.textContent=fa(pdState.qty)},
+  'pdtab':d=>{$$('.pd-tab').forEach(t=>t.classList.toggle('on',t.dataset.t===d.t));$('#pd-desc').classList.toggle('hide',d.t!=='desc');$('#pd-rvs').classList.toggle('hide',d.t!=='rvs')},
+  'faq':(d,el)=>{el.closest('.faq').classList.toggle('open')},
+  'acct-tab':d=>{acctTab=d.t;renderAccount()},
+  'logout':()=>{setSess(null);badge();toast('خارج شدی؛ به امید دیدار 🌷');location.hash='#/'},
+  'acc-del':()=>{const u=me();if(!u)return;if(!confirm('مطمئنی؟ همه‌ی اطلاعات حسابت پاک می‌شه.'))return;
+    S.users=S.users.filter(x=>x.id!==u.id);S.orders=S.orders.filter(o=>o.uid!==u.id);save();setSess(null);location.hash='#/';toast('حسابت حذف شد')},
+  'order-det':d=>{const el=$('#od-'+d.id);if(el)el.classList.toggle('open')},
+  'order-cancel':d=>{const o=S.orders.find(x=>x.id===d.id);if(o&&o.status==='pending'){o.status='canceled';o.hist.push({s:'canceled',ts:Date.now()});save();toast('سفارش لغو شد');renderAccount()}},
+  'reorder':d=>{const o=S.orders.find(x=>x.id===d.id);if(!o)return;o.items.forEach(i=>addCart(i.pid,i.color,i.size,i.qty));openDrawer()},
+  'ret-req':d=>{const o=S.orders.find(x=>x.id===d.id);if(!o)return;o.returnReq=Date.now();save();toast('درخواست مرجوعی ثبت شد؛ پشتیبانی بررسی می‌کنه 🌷','ok');renderAccount()},
+  'inv-view':d=>viewInvoice(d.id),
+  'addr-add':()=>openAddr(),'addr-edit':d=>openAddr(d.id),
+  'addr-del':d=>{const u=me();if(!u)return;if(!confirm('این آدرس حذف شه؟'))return;u.addresses=u.addresses.filter(a=>a.id!==d.id);save();renderAccount()},
+  'addr-save':()=>saveAddr(),'map-confirm':()=>mapConfirm(),'geo-btn':()=>geoSearch(),'geo-pick':d=>geoPick(+d.i),
+  'addr-pick':d=>{coState.addr=d.id;renderCheckout()},
+  'recip-toggle':()=>{coState.recip=!coState.recip;renderCheckout()},
+  'pay-pick':d=>{coState.pay=d.v;renderCheckout()},
+  'promo-apply':()=>{const c=$('#co-promo').value.trim().toUpperCase();const f=S.codes.find(x=>x.code===c);
+    if(f){coState.promo=f;toast('کد اعمال شد: '+fa(f.off)+'٪ تخفیف 🎉','ok')}else{coState.promo=null;toast('کد معتبر نیست 🥲','bad')}renderCheckout()},
+  'co-submit':()=>submitOrder(),
+  'cart-del':d=>{cart.splice(+d.i,1);saveCart();renderCart()},
+  'cart-plus':d=>{cart[+d.i].qty++;saveCart();renderCart()},
+  'cart-minus':d=>{const c=cart[+d.i];c.qty>1?c.qty--:cart.splice(+d.i,1);saveCart();renderCart()},
+  'go-checkout':()=>{closeDrawer();location.hash='#/checkout'},
+  'sup-open':()=>{renderSupport();$('#schat').hidden=false},
+  'sup-close':()=>{$('#schat').hidden=true},
+  'sup-start':()=>supStart(),'sup-send':()=>supSend(),
+  /* admin */
+  'adm-tab':d=>{admTab=d.t;renderAdmin()},'adm-exit':()=>{location.hash='#/'},
+  'adm-of':d=>{admOrderFilter=d.v;renderAdmin()},'adm-loyal':d=>{admLoyal=d.v==='1';renderAdmin()},
+  'pro-add':()=>openPro(),'pro-edit':d=>openPro(d.id),
+  'pro-del':d=>{if(!confirm('محصول حذف شه؟'))return;S.products=S.products.filter(p=>p.id!==d.id);save();renderAdmin()},
+  'pro-stock':d=>{const p=P_BY(d.id);if(p){p.stock++;save();renderAdmin()}},
+  'cat-add':()=>openCat(),'cat-edit':d=>openCat(d.id),
+  'cat-del':d=>{if(S.products.some(p=>p.cat===d.id)){toast('اول محصولات این دسته رو منتقل/حذف کن','bad');return}S.cats=S.cats.filter(c=>c.id!==d.id);save();renderAdmin()},
+  'cat-save':()=>saveCat(),
+  'chat-open':d=>{admChat=d.id;renderAdmin()},
+  'adm-chat-send':d=>{const c=S.chats.find(x=>x.id===d.id),t=$('#adm-chat-inp')?.value.trim();if(!c||!t)return;
+    c.msgs.push({from:'admin',text:t,ts:Date.now()});c.unread=0;save();renderAdmin()},
+  'rest-ok':d=>{const r=S.restock.find(x=>x.id===d.id);if(!r||r.done)return;r.done=true;save();
+    const u=S.users.find(x=>x.phone===r.phone);
+    pushN(u?'uid:'+u.id:'phone:'+r.phone,{type:'restock',title:'📦 خبر خوب!',body:'«'+(P_BY(r.pid)?.name||'کالا')+'» دوباره موجوده — عجله کن!'});
+    toast('اطلاع‌رسانی انجام شد ✓','ok');renderAdmin()},
+  'user-det':d=>openUserDet(d.id),'user-disc-open':d=>openUserDet(d.id),'user-disc-send':d=>sendDiscount(d.id),
+  'loyal-blast':()=>{const off=prompt('درصد تخفیف برای مشتریان ثابت؟','15');if(!off)return;const o=+off.replace(/\D/g,'')||15;
+    const code='BAHAR'+Math.floor(100+Math.random()*899);S.codes.push({code,off:o,ts:Date.now()});save();
+    S.users.filter(u=>u.role!=='admin'&&userOrders(u).length>=2).forEach(u=>pushN('uid:'+u.id,{type:'discount',title:'🎁 هدیه‌ی مشتری ثابت',body:'این کد فقط برای مشتری‌های ثابت بهار شاپه!',code,off:o}));
+    toast('کد '+code+' به همه‌ی ثابت‌ها ارسال شد ✓','ok');renderAdmin()},
+  'msg-del':d=>{S.notifs=S.notifs.filter(n=>n.id!==d.id);save();renderAdmin()},
+  'inv-open':d=>openInvAdmin(d.id),'inv-save':d=>saveInvoice(d.id),
+  'ret-ok':d=>{const o=S.orders.find(x=>x.id===d.id);if(!o)return;o.status='returned';o.hist.push({s:'returned',ts:Date.now()});
+    pushN('uid:'+o.uid,{type:'order',title:'مرجوعی سفارش '+fa(o.code)+' تأیید شد',body:'طبق شرایط مرجوعی پیگیری می‌شه.'});
+    save();toast('مرجوعی تأیید شد','ok');renderAdmin()},
+  'rev-reply':d=>{const r=S.reviews.find(x=>x.id===d.id);if(!r)return;r.reply=$('#rep-'+d.id)?.value.trim()||'';save();toast('پاسخ ثبت شد و زیر نظر نمایش داده می‌شه ✓','ok')},
+  'rev-del':d=>{S.reviews=S.reviews.filter(x=>x.id!==d.id);save();renderAdmin()},
+  'exp-json':()=>{const b=new Blob([JSON.stringify(S,null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='bahar-shop-backup.json';a.click();toast('فایل پشتیبان دانلود شد ✓','ok')},
+  'exp-copy':()=>copyText(JSON.stringify(S)),
+  'reset-all':()=>{if(!confirm('همه‌ی دیتاهای دمو پاک شه؟ برگشت‌پذیر نیست!'))return;Object.keys(localStorage).filter(k=>k.startsWith(KP)).forEach(k=>localStorage.removeItem(k));location.reload()},
+};
+/* delegation */
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-a],[data-tabjump]');if(!t)return;
+  if(t.dataset.tabjump)acctTab=t.dataset.tabjump;
+  const fn=A[t.dataset.a];if(fn)fn(t.dataset,t,e)});
+/* hero slider binding (state lives in DOM) */
+document.addEventListener('click',e=>{
+  const hp=e.target.closest('[data-a="hero-prev"],[data-a="hero-next"],[data-a="hero-dot"]');
+  if(!hp)return;
+  const slides=$$('.slide'),dots=$$('.hdot');if(!slides.length)return;
+  let cur=slides.findIndex(s=>s.classList.contains('on'));
+  if(hp.dataset.a==='hero-prev')cur=(cur-1+slides.length)%slides.length;
+  else if(hp.dataset.a==='hero-next')cur=(cur+1)%slides.length;
+  else cur=+hp.dataset.i;
+  slides.forEach((s,k)=>s.classList.toggle('on',k===cur));dots.forEach((s,k)=>s.classList.toggle('on',k===cur))});
+/* admin status change */
+document.addEventListener('change',e=>{const s=e.target.closest('[data-a="adm-st"]');if(!s)return;
+  const o=S.orders.find(x=>x.id===s.dataset.id);if(!o||o.status===s.value)return;
+  o.status=s.value;o.hist.push({s:o.status,ts:Date.now()});save();
+  pushN('uid:'+o.uid,{type:'order',title:'وضعیت سفارش '+fa(o.code)+' تغییر کرد',body:'وضعیت جدید: '+ST[o.status][0]});
+  toast('وضعیت ذخیره و به مشتری اطلاع داده شد ✓','ok');renderAdmin()});
+/* ================= INIT ================= */
+bindCityCombo();
+$('#ad-q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();geoSearch()}});
+renderFooter();badge();router();
+</script>
+</body>
+</html>
