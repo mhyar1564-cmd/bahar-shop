@@ -1,0 +1,21 @@
+body{font-family:Vazirmatn,Tahoma,sans-serif;background:#FBF4ED;color:#2A1B23;margin:0;line-height:1.9}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+header{background:#fff;border-bottom:1px solid #EBDCCB;padding:14px 0}
+.lg{font-weight:900;font-size:22px;color:#C13A6B;text-decoration:none}
+.lg b{color:#2A1B23}
+.card{background:#fff;border:1px solid #EBDCCB;border-radius:22px;padding:26px;margin:24px 0}
+h1{font-size:26px;margin:0 0 10px}
+.price{font-size:24px;color:#C13A6B;font-weight:800}
+del{color:#77616D;font-weight:400;margin-right:10px}
+.offb{background:#C13A6B;color:#fff;border-radius:99px;padding:3px 10px;font-size:13px;margin-right:8px}
+.meta{color:#77616D;font-size:14px}
+.chip{display:inline-block;background:#F6E9DD;border-radius:99px;padding:5px 13px;font-size:13px;margin:3px 2px;font-weight:700}
+.btn{display:inline-block;background:#C13A6B;color:#fff;padding:13px 30px;border-radius:99px;font-weight:800;text-decoration:none;margin-top:14px}
+.btn-o{background:#fff;color:#C13A6B;border:1.5px solid #EBDCCB}
+footer{background:#2A1B23;color:#C9B4A4;padding:22px 0;font-size:13.5px;margin-top:34px;text-align:center}
+a{color:#C13A6B}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.pc{background:#fff;border:1px solid #EBDCCB;border-radius:18px;padding:14px}
+.pc b{display:block;font-size:14px}
+.pc .pr{color:#C13A6B;font-weight:800}
+.crumb{font-size:13px;color:#77616D;margin:18px 0}

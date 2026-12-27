@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /*?amniyat.zx*
+
+Sitemap: https://bahardress.ir/sitemap.xml
